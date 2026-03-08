@@ -1,0 +1,215 @@
+{
+  "long_term_memory_supabase": {
+    "user_id": "NL-9982",
+    "metadata": {
+      "name": "Aryan Sharma",
+      "age": 28,
+      "dob": "1998-05-14",
+      "location": "Indiranagar, Bangalore",
+      "geo_coordinates": "12.9716° N, 77.5946° E",
+      "blood_group": "O+ve",
+      "emergency_contact": {
+        "name": "Priyanka Sharma",
+        "relation": "Sister",
+        "phone": "+91-98XXX-XXXXX",
+        "verified": true
+      },
+      "membership_tier": "Founder_Elite",
+      "loyalty_points": 14500,
+      "digital_twin_id": "DT-SH-9982-B"
+    },
+    "master_profile": {
+      "primary_goal": "Endurance Optimization",
+      "secondary_goals": [
+        "Lowering Resting Heart Rate",
+        "Hypertrophy",
+        "Posture Correction",
+        "Metabolic Flexibility"
+      ],
+      "biological_vitals_baseline": {
+        "structural": {
+          "height_cm": 182.4,
+          "base_weight_kg": 78.5,
+          "body_fat_pct": 14.2,
+          "visceral_fat_rating": 3,
+          "skeletal_muscle_mass_kg": 38.2,
+          "bone_density_zscore": 1.2,
+          "bmi": 23.7
+        },
+        "metabolic": {
+          "basal_metabolic_rate_kcal": 1850,
+          "fasting_glucose_mgdl": 88,
+          "hba1c_pct": 5.1,
+          "insulin_sensitivity_index": 0.92,
+          "lipid_panel": {
+            "hdl": 52,
+            "ldl": 94,
+            "triglycerides": 110,
+            "total_cholesterol": 168
+          }
+        },
+        "respiratory_cardiac": {
+          "vo2_max": 48.5,
+          "resting_heart_rate_bpm": 58,
+          "lung_capacity_liters": 5.8,
+          "resting_bp": "118/76 mmHg",
+          "spo2_baseline_pct": 98,
+          "respiratory_rate_resting": 14
+        },
+        "biomarkers": {
+          "vitamin_d3_level": 32,
+          "b12_level": 410,
+          "hemoglobin_gdl": 15.2,
+          "iron_ferritin_ngml": 85,
+          "cortisol_morning_mcgdl": 14.5,
+          "testosterone_total_ngdl": 650,
+          "crp_level_mg_l": 0.8
+        },
+        "physical_performance": {
+          "grip_strength_kg": 52,
+          "vertical_jump_cm": 45,
+          "max_pushups_1min": 42
+        }
+      },
+      "allergies": [
+        { "substance": "Peanuts", "severity": "Anaphylactic", "last_reaction": "2012" },
+        { "substance": "Dust Mites", "severity": "Moderate", "symptoms": ["Rhinitis"] },
+        { "substance": "Penicillin", "severity": "High", "alternative": "Clarithromycin" }
+      ],
+      "preferences": {
+        "diet": {
+          "type": "High Protein Vegetarian",
+          "macronutrient_ratio": "40:30:30",
+          "intermittent_fasting": "16/8",
+          "prohibited_items": ["Eggs", "Gelatin"]
+        },
+        "workout": {
+          "time": "05:30 AM",
+          "environment": "Outdoor/Hybrid",
+          "rest_day": "Sunday",
+          "recovery_tools": ["Foam Roller", "Cold Plunge"]
+        },
+        "ai_interaction": {
+          "tone": "Analytical/Direct",
+          "verbosity": "Low",
+          "proactive_alerts": true
+        },
+        "privacy": {
+          "encryption_level": "AES-256",
+          "zero_knowledge_sync": true,
+          "blockchain_hash_verification": true
+        }
+      }
+    },
+    "historical_records": {
+      "dental_vault": {
+        "active_version": "v3.2",
+        "history": [
+          {
+            "version": "v1.0",
+            "date": "2024-05-12",
+            "clinic": "City Dental",
+            "doctor": "Dr. Amit",
+            "finding": "Initial Cavity Check; Clear",
+            "treatments": "None"
+          },
+          {
+            "version": "v2.1",
+            "date": "2025-01-20",
+            "clinic": "Apex Dental",
+            "doctor": "Dr. S. Ray",
+            "finding": "Mild Gingivitis; Sub-gingival scaling recommended",
+            "status": "Completed"
+          },
+          {
+            "version": "v3.2",
+            "date": "2026-02-15",
+            "clinic": "Apex Dental",
+            "finding": "Wisdom tooth (Lower Left 38) Mesioangular impaction; Grade 2",
+            "xray_id": "XR-8821",
+            "diagnosis": "Impacted Third Molar"
+          }
+        ]
+      },
+      "cardiovascular_matrix": {
+        "active_version": "v4.0",
+        "history": [
+          {
+            "version": "v1.0",
+            "date": "2026-01-15",
+            "avg_hr": 68,
+            "max_hr": 172,
+            "hrv": 55,
+            "ecg_lead_ii": "Normal Sinus Rhythm",
+            "status": "Optimal",
+            "notes": "Post-recovery from flu"
+          },
+          {
+            "version": "v2.0",
+            "date": "2026-02-10",
+            "avg_hr": 72,
+            "max_hr": 178,
+            "hrv": 48,
+            "ecg_lead_ii": "Sinus Tachycardia noted during peak interval",
+            "status": "Stress_Detected",
+            "environmental_factor": "Work Stress/Caffeine"
+          },
+          {
+            "version": "v4.0",
+            "date": "2026-02-24",
+            "avg_hr": 65,
+            "max_hr": 165,
+            "hrv": 62,
+            "ecg_lead_ii": "Optimal Recovery Rhythm",
+            "status": "Recovery_Confirmed",
+            "notes": "Parasympathetic nervous system dominance detected"
+          }
+        ]
+      },
+      "fitness_milestones_deep": [
+        {
+          "activity": "5K Run",
+          "performance": { "time": "22:45", "pace": "4:33", "cadence": 178 },
+          "physiological": { "avg_hr": 165, "cal_burned": 380 },
+          "date": "2026-01-20"
+        },
+        {
+          "activity": "Bench Press",
+          "performance": { "max_rep": "95kg", "sets": 5, "volume_total": "2850kg" },
+          "form_ai_score": 0.92,
+          "date": "2026-02-15"
+        },
+        {
+          "activity": "Deadlift",
+          "performance": { "max_rep": "140kg", "one_rep_max_est": "145kg" },
+          "biomechanics": { "hip_hinge_score": 0.88, "spine_alignment": "Neutral" },
+          "date": "2026-02-18"
+        }
+      ],
+      "medical_interventions": {
+        "surgeries": [],
+        "vaccinations": [
+          { "type": "Covid-19", "doses": 3, "last_date": "2023-11-05" },
+          { "type": "Hepatitis B", "status": "Completed" }
+        ],
+        "scheduled_appointments": [
+          {
+            "date": "2026-03-05",
+            "specialty": "Cardiology",
+            "doctor": "Dr. K. Verma",
+            "reason": "Quarterly Performance Review",
+            "location": "Narayana Health",
+            "status": "Scheduled"
+          },
+          {
+            "date": "2026-03-12",
+            "specialty": "Dentist",
+            "doctor": "Dr. S. Ray",
+            "reason": "Wisdom Tooth Extraction Consultation",
+            "status": "Pending_Confirmation"
+          }
+        ]
+      }
+    }
+  }
+}

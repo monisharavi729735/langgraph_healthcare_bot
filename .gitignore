@@ -1,0 +1,4 @@
+/env
+.env
+__pycache__
+# ideally add *.json as well, but this is generated for demo purposes hence alright

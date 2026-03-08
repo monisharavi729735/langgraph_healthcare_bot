@@ -1,0 +1,5068 @@
+{
+  "users": [
+    {
+      "long_term_memory_supabase": {
+        "user_id": "NL-9982",
+        "metadata": {
+          "name": "Aryan Sharma",
+          "age": 28,
+          "dob": "1998-05-14",
+          "location": "Indiranagar, Bangalore",
+          "geo_coordinates": "12.9716\u00b0 N, 77.5946\u00b0 E",
+          "blood_group": "O+ve",
+          "emergency_contact": {
+            "name": "Priyanka Sharma",
+            "relation": "Sister",
+            "phone": "+91-98XXX-XXXXX",
+            "verified": true
+          },
+          "membership_tier": "Founder_Elite",
+          "loyalty_points": 14500,
+          "digital_twin_id": "DT-SH-9982-B"
+        },
+        "master_profile": {
+          "primary_goal": "Endurance Optimization",
+          "secondary_goals": [
+            "Lowering Resting Heart Rate",
+            "Hypertrophy",
+            "Posture Correction",
+            "Metabolic Flexibility"
+          ],
+          "biological_vitals_baseline": {
+            "structural": {
+              "height_cm": 182.4,
+              "base_weight_kg": 78.5,
+              "body_fat_pct": 14.2,
+              "visceral_fat_rating": 3,
+              "skeletal_muscle_mass_kg": 38.2,
+              "bone_density_zscore": 1.2,
+              "bmi": 23.7
+            },
+            "metabolic": {
+              "basal_metabolic_rate_kcal": 1850,
+              "fasting_glucose_mgdl": 88,
+              "hba1c_pct": 5.1,
+              "insulin_sensitivity_index": 0.92,
+              "lipid_panel": {
+                "hdl": 52,
+                "ldl": 94,
+                "triglycerides": 110,
+                "total_cholesterol": 168
+              }
+            },
+            "respiratory_cardiac": {
+              "vo2_max": 48.5,
+              "resting_heart_rate_bpm": 58,
+              "lung_capacity_liters": 5.8,
+              "resting_bp": "118/76 mmHg",
+              "spo2_baseline_pct": 98,
+              "respiratory_rate_resting": 14
+            },
+            "biomarkers": {
+              "vitamin_d3_level": 32,
+              "b12_level": 410,
+              "hemoglobin_gdl": 15.2,
+              "iron_ferritin_ngml": 85,
+              "cortisol_morning_mcgdl": 14.5,
+              "testosterone_total_ngdl": 650,
+              "crp_level_mg_l": 0.8
+            },
+            "physical_performance": {
+              "grip_strength_kg": 52,
+              "vertical_jump_cm": 45,
+              "max_pushups_1min": 42
+            }
+          },
+          "allergies": [
+            {
+              "substance": "Peanuts",
+              "severity": "Anaphylactic",
+              "last_reaction": "2012"
+            },
+            {
+              "substance": "Dust Mites",
+              "severity": "Moderate",
+              "symptoms": [
+                "Rhinitis"
+              ]
+            },
+            {
+              "substance": "Penicillin",
+              "severity": "High",
+              "alternative": "Clarithromycin"
+            }
+          ],
+          "preferences": {
+            "diet": {
+              "type": "High Protein Vegetarian",
+              "macronutrient_ratio": "40:30:30",
+              "intermittent_fasting": "16/8",
+              "prohibited_items": [
+                "Eggs",
+                "Gelatin"
+              ]
+            },
+            "workout": {
+              "time": "05:30 AM",
+              "environment": "Outdoor/Hybrid",
+              "rest_day": "Sunday",
+              "recovery_tools": [
+                "Foam Roller",
+                "Cold Plunge"
+              ]
+            },
+            "ai_interaction": {
+              "tone": "Analytical/Direct",
+              "verbosity": "Low",
+              "proactive_alerts": true
+            },
+            "privacy": {
+              "encryption_level": "AES-256",
+              "zero_knowledge_sync": true,
+              "blockchain_hash_verification": true
+            }
+          }
+        },
+        "historical_records": {
+          "dental_vault": {
+            "active_version": "v3.2",
+            "history": [
+              {
+                "version": "v1.0",
+                "date": "2024-05-12",
+                "clinic": "City Dental",
+                "doctor": "Dr. Amit",
+                "finding": "Initial Cavity Check; Clear",
+                "treatments": "None"
+              },
+              {
+                "version": "v2.1",
+                "date": "2025-01-20",
+                "clinic": "Apex Dental",
+                "doctor": "Dr. S. Ray",
+                "finding": "Mild Gingivitis; Sub-gingival scaling recommended",
+                "status": "Completed"
+              },
+              {
+                "version": "v3.2",
+                "date": "2026-02-15",
+                "clinic": "Apex Dental",
+                "finding": "Wisdom tooth (Lower Left 38) Mesioangular impaction; Grade 2",
+                "xray_id": "XR-8821",
+                "diagnosis": "Impacted Third Molar"
+              }
+            ]
+          },
+          "cardiovascular_matrix": {
+            "active_version": "v4.0",
+            "history": [
+              {
+                "version": "v1.0",
+                "date": "2026-01-15",
+                "avg_hr": 68,
+                "max_hr": 172,
+                "hrv": 55,
+                "ecg_lead_ii": "Normal Sinus Rhythm",
+                "status": "Optimal",
+                "notes": "Post-recovery from flu"
+              },
+              {
+                "version": "v2.0",
+                "date": "2026-02-10",
+                "avg_hr": 72,
+                "max_hr": 178,
+                "hrv": 48,
+                "ecg_lead_ii": "Sinus Tachycardia noted during peak interval",
+                "status": "Stress_Detected",
+                "environmental_factor": "Work Stress/Caffeine"
+              },
+              {
+                "version": "v4.0",
+                "date": "2026-02-24",
+                "avg_hr": 65,
+                "max_hr": 165,
+                "hrv": 62,
+                "ecg_lead_ii": "Optimal Recovery Rhythm",
+                "status": "Recovery_Confirmed",
+                "notes": "Parasympathetic nervous system dominance detected"
+              }
+            ]
+          },
+          "fitness_milestones_deep": [
+            {
+              "activity": "5K Run",
+              "performance": {
+                "time": "22:45",
+                "pace": "4:33",
+                "cadence": 178
+              },
+              "physiological": {
+                "avg_hr": 165,
+                "cal_burned": 380
+              },
+              "date": "2026-01-20"
+            },
+            {
+              "activity": "Bench Press",
+              "performance": {
+                "max_rep": "95kg",
+                "sets": 5,
+                "volume_total": "2850kg"
+              },
+              "form_ai_score": 0.92,
+              "date": "2026-02-15"
+            },
+            {
+              "activity": "Deadlift",
+              "performance": {
+                "max_rep": "140kg",
+                "one_rep_max_est": "145kg"
+              },
+              "biomechanics": {
+                "hip_hinge_score": 0.88,
+                "spine_alignment": "Neutral"
+              },
+              "date": "2026-02-18"
+            }
+          ],
+          "medical_interventions": {
+            "surgeries": [],
+            "vaccinations": [
+              {
+                "type": "Covid-19",
+                "doses": 3,
+                "last_date": "2023-11-05"
+              },
+              {
+                "type": "Hepatitis B",
+                "status": "Completed"
+              }
+            ],
+            "scheduled_appointments": [
+              {
+                "date": "2026-03-05",
+                "specialty": "Cardiology",
+                "doctor": "Dr. K. Verma",
+                "reason": "Quarterly Performance Review",
+                "location": "Narayana Health",
+                "status": "Scheduled"
+              },
+              {
+                "date": "2026-03-12",
+                "specialty": "Dentist",
+                "doctor": "Dr. S. Ray",
+                "reason": "Wisdom Tooth Extraction Consultation",
+                "status": "Pending_Confirmation"
+              }
+            ]
+          }
+        }
+      }
+    },
+    {
+      "long_term_memory_supabase": {
+        "user_id": "NL-9983",
+        "metadata": {
+          "name": "Vikram Gupta",
+          "age": 22,
+          "gender": "male",
+          "dob": "2004-12-09",
+          "location": "Alwarpet, Chennai",
+          "geo_coordinates": "13.0418\u00b0 N, 80.2341\u00b0 E",
+          "blood_group": "O-ve",
+          "emergency_contact": {
+            "name": "Mohan Gupta",
+            "relation": "Sibling",
+            "phone": "+91-98XXX-XXXXX",
+            "verified": true
+          },
+          "membership_tier": "Founder_Elite",
+          "loyalty_points": 7413,
+          "digital_twin_id": "DT-GU-9983-B"
+        },
+        "master_profile": {
+          "primary_goal": "Cardiovascular Health",
+          "secondary_goals": [
+            "Lowering Resting Heart Rate",
+            "Metabolic Flexibility",
+            "Hormonal Balance",
+            "Core Strength"
+          ],
+          "biological_vitals_baseline": {
+            "structural": {
+              "height_cm": 174.2,
+              "base_weight_kg": 63.0,
+              "body_fat_pct": 17.3,
+              "visceral_fat_rating": 6,
+              "skeletal_muscle_mass_kg": 27.8,
+              "bone_density_zscore": 1.3,
+              "bmi": 20.8
+            },
+            "metabolic": {
+              "basal_metabolic_rate_kcal": 2058,
+              "fasting_glucose_mgdl": 92,
+              "hba1c_pct": 5.0,
+              "insulin_sensitivity_index": 0.7,
+              "lipid_panel": {
+                "hdl": 72,
+                "ldl": 98,
+                "triglycerides": 170,
+                "total_cholesterol": 194
+              }
+            },
+            "respiratory_cardiac": {
+              "vo2_max": 44.4,
+              "resting_heart_rate_bpm": 63,
+              "lung_capacity_liters": 6.2,
+              "resting_bp": "109/68 mmHg",
+              "spo2_baseline_pct": 99,
+              "respiratory_rate_resting": 14
+            },
+            "biomarkers": {
+              "vitamin_d3_level": 23,
+              "b12_level": 403,
+              "hemoglobin_gdl": 14.9,
+              "iron_ferritin_ngml": 76,
+              "cortisol_morning_mcgdl": 10.8,
+              "testosterone_total_ngdl": 854,
+              "crp_level_mg_l": 2.3
+            },
+            "physical_performance": {
+              "grip_strength_kg": 36,
+              "vertical_jump_cm": 44,
+              "max_pushups_1min": 49
+            }
+          },
+          "allergies": [
+            {
+              "substance": "Shellfish",
+              "severity": "High",
+              "last_reaction": "2019"
+            },
+            {
+              "substance": "Dairy",
+              "severity": "Mild",
+              "symptoms": [
+                "GI Distress"
+              ]
+            },
+            {
+              "substance": "Latex",
+              "severity": "Moderate",
+              "symptoms": [
+                "Urticaria"
+              ]
+            }
+          ],
+          "preferences": {
+            "diet": {
+              "type": "Keto",
+              "macronutrient_ratio": "40:30:30",
+              "intermittent_fasting": "16/8",
+              "prohibited_items": [
+                "Red Meat"
+              ]
+            },
+            "workout": {
+              "time": "06:00 AM",
+              "environment": "Mixed",
+              "rest_day": "No fixed rest day",
+              "recovery_tools": [
+                "Sauna"
+              ]
+            },
+            "ai_interaction": {
+              "tone": "Conversational",
+              "verbosity": "High",
+              "proactive_alerts": false
+            },
+            "privacy": {
+              "encryption_level": "AES-256",
+              "zero_knowledge_sync": true,
+              "blockchain_hash_verification": false
+            }
+          }
+        },
+        "historical_records": {
+          "dental_vault": {
+            "active_version": "v2.1",
+            "history": [
+              {
+                "version": "v1.0",
+                "date": "2025-02-17",
+                "clinic": "City Dental",
+                "doctor": "Dr. B. Gupta",
+                "finding": "Mild Gingivitis; Sub-gingival scaling recommended",
+                "treatments": "None"
+              },
+              {
+                "version": "v2.1",
+                "date": "2025-07-13",
+                "clinic": "City Dental",
+                "doctor": "Dr. R. Singh",
+                "finding": "Early stage periodontitis detected; Deep cleaning advised",
+                "status": "Pending"
+              }
+            ]
+          },
+          "cardiovascular_matrix": {
+            "active_version": "v3.0",
+            "history": [
+              {
+                "version": "v1.0",
+                "date": "2026-01-10",
+                "avg_hr": 65,
+                "max_hr": 172,
+                "hrv": 38,
+                "ecg_lead_ii": "Mild Bradycardia",
+                "status": "Recovery_Confirmed",
+                "notes": "Post-travel fatigue"
+              },
+              {
+                "version": "v2.0",
+                "date": "2026-02-05",
+                "avg_hr": 66,
+                "max_hr": 175,
+                "hrv": 47,
+                "ecg_lead_ii": "Optimal Recovery Rhythm",
+                "status": "Optimal",
+                "notes": "Post-workout recovery"
+              },
+              {
+                "version": "v3.0",
+                "date": "2026-02-28",
+                "avg_hr": 63,
+                "max_hr": 159,
+                "hrv": 62,
+                "ecg_lead_ii": "Optimal Recovery Rhythm",
+                "status": "Elevated",
+                "notes": "Post-travel fatigue"
+              }
+            ]
+          },
+          "fitness_milestones_deep": [
+            {
+              "activity": "5K Run",
+              "performance": {
+                "time": "24:45",
+                "pace": "3:02",
+                "cadence": 176
+              },
+              "physiological": {
+                "avg_hr": 159,
+                "cal_burned": 477
+              },
+              "date": "2026-01-19"
+            },
+            {
+              "activity": "Bench Press",
+              "performance": {
+                "max_rep": "70kg",
+                "sets": 3,
+                "volume_total": "1613kg"
+              },
+              "form_ai_score": 0.82,
+              "date": "2026-01-30"
+            },
+            {
+              "activity": "Deadlift",
+              "performance": {
+                "max_rep": "130kg",
+                "one_rep_max_est": "110kg"
+              },
+              "biomechanics": {
+                "hip_hinge_score": 0.79,
+                "spine_alignment": "Neutral"
+              },
+              "date": "2026-02-12"
+            }
+          ],
+          "medical_interventions": {
+            "surgeries": [],
+            "vaccinations": [
+              {
+                "type": "Covid-19",
+                "doses": 2,
+                "last_date": "2023-11-11"
+              },
+              {
+                "type": "Hepatitis B",
+                "status": "Completed"
+              },
+              {
+                "type": "Influenza",
+                "frequency": "Annual",
+                "last_dose": "2025-09-10"
+              }
+            ],
+            "scheduled_appointments": [
+              {
+                "date": "2026-06-04",
+                "specialty": "Endocrinology",
+                "doctor": "Dr. A. Mehta",
+                "reason": "Consultation",
+                "location": "Manipal Hospitals",
+                "status": "Scheduled"
+              },
+              {
+                "date": "2026-05-12",
+                "specialty": "Sports Medicine",
+                "doctor": "Dr. R. Singh",
+                "reason": "Annual Physical",
+                "location": "Manipal Hospitals",
+                "status": "Confirmed"
+              }
+            ]
+          }
+        }
+      }
+    },
+    {
+      "long_term_memory_supabase": {
+        "user_id": "NL-9984",
+        "metadata": {
+          "name": "Neha Gupta",
+          "age": 27,
+          "gender": "female",
+          "dob": "1999-08-01",
+          "location": "Banjara Hills, Hyderabad",
+          "geo_coordinates": "17.4156\u00b0 N, 78.4347\u00b0 E",
+          "blood_group": "B+ve",
+          "emergency_contact": {
+            "name": "Deepa Gupta",
+            "relation": "Partner",
+            "phone": "+91-98XXX-XXXXX",
+            "verified": true
+          },
+          "membership_tier": "Premium",
+          "loyalty_points": 15998,
+          "digital_twin_id": "DT-GU-9984-B"
+        },
+        "master_profile": {
+          "primary_goal": "Stress Reduction",
+          "secondary_goals": [
+            "Sleep Quality",
+            "Injury Prevention",
+            "Metabolic Flexibility",
+            "Hormonal Balance"
+          ],
+          "biological_vitals_baseline": {
+            "structural": {
+              "height_cm": 170.1,
+              "base_weight_kg": 56.2,
+              "body_fat_pct": 23.9,
+              "visceral_fat_rating": 7,
+              "skeletal_muscle_mass_kg": 24.7,
+              "bone_density_zscore": 0.7,
+              "bmi": 19.4
+            },
+            "metabolic": {
+              "basal_metabolic_rate_kcal": 1841,
+              "fasting_glucose_mgdl": 89,
+              "hba1c_pct": 5.4,
+              "insulin_sensitivity_index": 0.81,
+              "lipid_panel": {
+                "hdl": 41,
+                "ldl": 77,
+                "triglycerides": 82,
+                "total_cholesterol": 191
+              }
+            },
+            "respiratory_cardiac": {
+              "vo2_max": 35.4,
+              "resting_heart_rate_bpm": 70,
+              "lung_capacity_liters": 5.8,
+              "resting_bp": "127/74 mmHg",
+              "spo2_baseline_pct": 96,
+              "respiratory_rate_resting": 13
+            },
+            "biomarkers": {
+              "vitamin_d3_level": 27,
+              "b12_level": 562,
+              "hemoglobin_gdl": 14.2,
+              "iron_ferritin_ngml": 69,
+              "cortisol_morning_mcgdl": 10.3,
+              "testosterone_total_ngdl": 63,
+              "crp_level_mg_l": 3.3
+            },
+            "physical_performance": {
+              "grip_strength_kg": 40,
+              "vertical_jump_cm": 45,
+              "max_pushups_1min": 46
+            }
+          },
+          "allergies": [],
+          "preferences": {
+            "diet": {
+              "type": "Mediterranean",
+              "macronutrient_ratio": "30:40:30",
+              "intermittent_fasting": "14/10",
+              "prohibited_items": [
+                "Processed Sugar",
+                "Gelatin"
+              ]
+            },
+            "workout": {
+              "time": "05:30 AM",
+              "environment": "CrossFit Box",
+              "rest_day": "Sunday",
+              "recovery_tools": [
+                "Yoga Mat"
+              ]
+            },
+            "ai_interaction": {
+              "tone": "Empathetic",
+              "verbosity": "Low",
+              "proactive_alerts": true
+            },
+            "privacy": {
+              "encryption_level": "AES-256",
+              "zero_knowledge_sync": true,
+              "blockchain_hash_verification": true
+            }
+          }
+        },
+        "historical_records": {
+          "dental_vault": {
+            "active_version": "v2.1",
+            "history": [
+              {
+                "version": "v1.0",
+                "date": "2024-12-03",
+                "clinic": "Dentex",
+                "doctor": "Dr. A. Mehta",
+                "finding": "Routine cleaning; No issues found",
+                "treatments": "None"
+              },
+              {
+                "version": "v2.1",
+                "date": "2025-09-28",
+                "clinic": "Dentex",
+                "doctor": "Dr. P. Nair",
+                "finding": "Crown placement required on molar 26",
+                "status": "Pending"
+              }
+            ]
+          },
+          "cardiovascular_matrix": {
+            "active_version": "v3.0",
+            "history": [
+              {
+                "version": "v1.0",
+                "date": "2026-01-10",
+                "avg_hr": 75,
+                "max_hr": 160,
+                "hrv": 58,
+                "ecg_lead_ii": "Normal Sinus Rhythm",
+                "status": "Recovery_Confirmed",
+                "notes": "Post-travel fatigue"
+              },
+              {
+                "version": "v2.0",
+                "date": "2026-02-05",
+                "avg_hr": 61,
+                "max_hr": 153,
+                "hrv": 53,
+                "ecg_lead_ii": "Normal Sinus Rhythm with occasional ectopic beats",
+                "status": "Optimal",
+                "notes": "Post-workout recovery"
+              },
+              {
+                "version": "v3.0",
+                "date": "2026-02-28",
+                "avg_hr": 62,
+                "max_hr": 171,
+                "hrv": 69,
+                "ecg_lead_ii": "Normal Sinus Rhythm with occasional ectopic beats",
+                "status": "Stress_Detected",
+                "notes": "Baseline reading"
+              }
+            ]
+          },
+          "fitness_milestones_deep": [
+            {
+              "activity": "5K Run",
+              "performance": {
+                "time": "27:25",
+                "pace": "5:28",
+                "cadence": 183
+              },
+              "physiological": {
+                "avg_hr": 178,
+                "cal_burned": 395
+              },
+              "date": "2026-01-08"
+            },
+            {
+              "activity": "Bench Press",
+              "performance": {
+                "max_rep": "80kg",
+                "sets": 3,
+                "volume_total": "1462kg"
+              },
+              "form_ai_score": 0.8,
+              "date": "2026-02-07"
+            },
+            {
+              "activity": "Deadlift",
+              "performance": {
+                "max_rep": "110kg",
+                "one_rep_max_est": "120kg"
+              },
+              "biomechanics": {
+                "hip_hinge_score": 0.7,
+                "spine_alignment": "Optimal"
+              },
+              "date": "2026-02-10"
+            }
+          ],
+          "medical_interventions": {
+            "surgeries": [],
+            "vaccinations": [
+              {
+                "type": "Covid-19",
+                "doses": 3,
+                "last_date": "2023-08-07"
+              },
+              {
+                "type": "Hepatitis B",
+                "status": "Completed"
+              },
+              {
+                "type": "Influenza",
+                "frequency": "Annual",
+                "last_dose": "2025-10-02"
+              }
+            ],
+            "scheduled_appointments": [
+              {
+                "date": "2026-04-12",
+                "specialty": "Endocrinology",
+                "doctor": "Dr. K. Verma",
+                "reason": "Follow-up",
+                "location": "Apollo Hospitals",
+                "status": "Confirmed"
+              }
+            ]
+          }
+        }
+      }
+    },
+    {
+      "long_term_memory_supabase": {
+        "user_id": "NL-9985",
+        "metadata": {
+          "name": "Nikhil Kumar",
+          "age": 34,
+          "gender": "male",
+          "dob": "1992-01-13",
+          "location": "Banjara Hills, Hyderabad",
+          "geo_coordinates": "17.4156\u00b0 N, 78.4347\u00b0 E",
+          "blood_group": "O+ve",
+          "emergency_contact": {
+            "name": "Ravi Kumar",
+            "relation": "Parent",
+            "phone": "+91-98XXX-XXXXX",
+            "verified": true
+          },
+          "membership_tier": "Standard",
+          "loyalty_points": 4282,
+          "digital_twin_id": "DT-KU-9985-B"
+        },
+        "master_profile": {
+          "primary_goal": "Metabolic Health",
+          "secondary_goals": [
+            "Mental Wellness",
+            "Sleep Quality",
+            "Lowering Resting Heart Rate",
+            "Fat Loss"
+          ],
+          "biological_vitals_baseline": {
+            "structural": {
+              "height_cm": 161.7,
+              "base_weight_kg": 84.3,
+              "body_fat_pct": 21.1,
+              "visceral_fat_rating": 2,
+              "skeletal_muscle_mass_kg": 41.7,
+              "bone_density_zscore": 0.7,
+              "bmi": 32.2
+            },
+            "metabolic": {
+              "basal_metabolic_rate_kcal": 1688,
+              "fasting_glucose_mgdl": 97,
+              "hba1c_pct": 5.1,
+              "insulin_sensitivity_index": 0.77,
+              "lipid_panel": {
+                "hdl": 54,
+                "ldl": 129,
+                "triglycerides": 137,
+                "total_cholesterol": 172
+              }
+            },
+            "respiratory_cardiac": {
+              "vo2_max": 45.8,
+              "resting_heart_rate_bpm": 72,
+              "lung_capacity_liters": 6.2,
+              "resting_bp": "123/72 mmHg",
+              "spo2_baseline_pct": 96,
+              "respiratory_rate_resting": 12
+            },
+            "biomarkers": {
+              "vitamin_d3_level": 30,
+              "b12_level": 483,
+              "hemoglobin_gdl": 14.9,
+              "iron_ferritin_ngml": 128,
+              "cortisol_morning_mcgdl": 8.9,
+              "testosterone_total_ngdl": 835,
+              "crp_level_mg_l": 1.2
+            },
+            "physical_performance": {
+              "grip_strength_kg": 45,
+              "vertical_jump_cm": 29,
+              "max_pushups_1min": 18
+            }
+          },
+          "allergies": [],
+          "preferences": {
+            "diet": {
+              "type": "Paleo",
+              "macronutrient_ratio": "35:35:30",
+              "intermittent_fasting": "None",
+              "prohibited_items": [
+                "Red Meat"
+              ]
+            },
+            "workout": {
+              "time": "12:00 PM",
+              "environment": "Swimming Pool",
+              "rest_day": "No fixed rest day",
+              "recovery_tools": [
+                "Foam Roller"
+              ]
+            },
+            "ai_interaction": {
+              "tone": "Analytical/Direct",
+              "verbosity": "High",
+              "proactive_alerts": true
+            },
+            "privacy": {
+              "encryption_level": "AES-256",
+              "zero_knowledge_sync": true,
+              "blockchain_hash_verification": true
+            }
+          }
+        },
+        "historical_records": {
+          "dental_vault": {
+            "active_version": "v2.1",
+            "history": [
+              {
+                "version": "v1.0",
+                "date": "2024-10-31",
+                "clinic": "City Dental",
+                "doctor": "Dr. S. Ray",
+                "finding": "Hairline fracture on incisor 11; Monitoring required",
+                "treatments": "None"
+              },
+              {
+                "version": "v2.1",
+                "date": "2025-12-03",
+                "clinic": "SmilePro",
+                "doctor": "Dr. R. Singh",
+                "finding": "Crown placement required on molar 26",
+                "status": "Pending"
+              }
+            ]
+          },
+          "cardiovascular_matrix": {
+            "active_version": "v3.0",
+            "history": [
+              {
+                "version": "v1.0",
+                "date": "2026-01-10",
+                "avg_hr": 75,
+                "max_hr": 176,
+                "hrv": 75,
+                "ecg_lead_ii": "Normal Sinus Rhythm with occasional ectopic beats",
+                "status": "Stress_Detected",
+                "notes": "Post-workout recovery"
+              },
+              {
+                "version": "v2.0",
+                "date": "2026-02-05",
+                "avg_hr": 62,
+                "max_hr": 152,
+                "hrv": 70,
+                "ecg_lead_ii": "Normal Sinus Rhythm",
+                "status": "Elevated",
+                "notes": "Post-workout recovery"
+              },
+              {
+                "version": "v3.0",
+                "date": "2026-02-28",
+                "avg_hr": 72,
+                "max_hr": 160,
+                "hrv": 53,
+                "ecg_lead_ii": "Normal Sinus Rhythm with occasional ectopic beats",
+                "status": "Stress_Detected",
+                "notes": "High-stress period"
+              }
+            ]
+          },
+          "fitness_milestones_deep": [
+            {
+              "activity": "5K Run",
+              "performance": {
+                "time": "28:15",
+                "pace": "5:25",
+                "cadence": 159
+              },
+              "physiological": {
+                "avg_hr": 164,
+                "cal_burned": 397
+              },
+              "date": "2026-01-21"
+            },
+            {
+              "activity": "Bench Press",
+              "performance": {
+                "max_rep": "70kg",
+                "sets": 3,
+                "volume_total": "3077kg"
+              },
+              "form_ai_score": 0.88,
+              "date": "2026-02-06"
+            },
+            {
+              "activity": "Deadlift",
+              "performance": {
+                "max_rep": "90kg",
+                "one_rep_max_est": "100kg"
+              },
+              "biomechanics": {
+                "hip_hinge_score": 0.83,
+                "spine_alignment": "Optimal"
+              },
+              "date": "2026-01-17"
+            }
+          ],
+          "medical_interventions": {
+            "surgeries": [
+              {
+                "type": "Tonsillectomy",
+                "year": 2015,
+                "hospital": "Manipal"
+              }
+            ],
+            "vaccinations": [
+              {
+                "type": "Covid-19",
+                "doses": 2,
+                "last_date": "2023-03-02"
+              },
+              {
+                "type": "Hepatitis B",
+                "status": "Completed"
+              },
+              {
+                "type": "Influenza",
+                "frequency": "Annual",
+                "last_dose": "2025-10-12"
+              }
+            ],
+            "scheduled_appointments": [
+              {
+                "date": "2026-04-27",
+                "specialty": "Endocrinology",
+                "doctor": "Dr. P. Nair",
+                "reason": "Follow-up",
+                "location": "Aster CMI",
+                "status": "Scheduled"
+              }
+            ]
+          }
+        }
+      }
+    },
+    {
+      "long_term_memory_supabase": {
+        "user_id": "NL-9986",
+        "metadata": {
+          "name": "Rohan Mehta",
+          "age": 50,
+          "gender": "male",
+          "dob": "1976-06-07",
+          "location": "Alwarpet, Chennai",
+          "geo_coordinates": "13.0418\u00b0 N, 80.2341\u00b0 E",
+          "blood_group": "B+ve",
+          "emergency_contact": {
+            "name": "Deepa Mehta",
+            "relation": "Sibling",
+            "phone": "+91-98XXX-XXXXX",
+            "verified": true
+          },
+          "membership_tier": "Pro",
+          "loyalty_points": 18454,
+          "digital_twin_id": "DT-ME-9986-B"
+        },
+        "master_profile": {
+          "primary_goal": "Muscle Gain",
+          "secondary_goals": [
+            "Metabolic Flexibility",
+            "Core Strength",
+            "Mental Wellness",
+            "Fat Loss"
+          ],
+          "biological_vitals_baseline": {
+            "structural": {
+              "height_cm": 177.0,
+              "base_weight_kg": 78.1,
+              "body_fat_pct": 7.8,
+              "visceral_fat_rating": 1,
+              "skeletal_muscle_mass_kg": 35.2,
+              "bone_density_zscore": 0.8,
+              "bmi": 24.9
+            },
+            "metabolic": {
+              "basal_metabolic_rate_kcal": 1993,
+              "fasting_glucose_mgdl": 97,
+              "hba1c_pct": 5.7,
+              "insulin_sensitivity_index": 0.81,
+              "lipid_panel": {
+                "hdl": 66,
+                "ldl": 92,
+                "triglycerides": 140,
+                "total_cholesterol": 200
+              }
+            },
+            "respiratory_cardiac": {
+              "vo2_max": 55.8,
+              "resting_heart_rate_bpm": 63,
+              "lung_capacity_liters": 5.9,
+              "resting_bp": "115/73 mmHg",
+              "spo2_baseline_pct": 97,
+              "respiratory_rate_resting": 17
+            },
+            "biomarkers": {
+              "vitamin_d3_level": 29,
+              "b12_level": 602,
+              "hemoglobin_gdl": 14.5,
+              "iron_ferritin_ngml": 41,
+              "cortisol_morning_mcgdl": 10.5,
+              "testosterone_total_ngdl": 305,
+              "crp_level_mg_l": 3.3
+            },
+            "physical_performance": {
+              "grip_strength_kg": 46,
+              "vertical_jump_cm": 44,
+              "max_pushups_1min": 60
+            }
+          },
+          "allergies": [
+            {
+              "substance": "Shellfish",
+              "severity": "High",
+              "last_reaction": "2019"
+            },
+            {
+              "substance": "Latex",
+              "severity": "Moderate",
+              "symptoms": [
+                "Urticaria"
+              ]
+            },
+            {
+              "substance": "Penicillin",
+              "severity": "High",
+              "alternative": "Clarithromycin"
+            }
+          ],
+          "preferences": {
+            "diet": {
+              "type": "Paleo",
+              "macronutrient_ratio": "40:30:30",
+              "intermittent_fasting": "14/10",
+              "prohibited_items": [
+                "Gelatin",
+                "Fried Food"
+              ]
+            },
+            "workout": {
+              "time": "06:00 AM",
+              "environment": "Outdoor/Hybrid",
+              "rest_day": "Sunday",
+              "recovery_tools": [
+                "Sauna",
+                "Compression Boots"
+              ]
+            },
+            "ai_interaction": {
+              "tone": "Analytical/Direct",
+              "verbosity": "Medium",
+              "proactive_alerts": false
+            },
+            "privacy": {
+              "encryption_level": "AES-256",
+              "zero_knowledge_sync": true,
+              "blockchain_hash_verification": true
+            }
+          }
+        },
+        "historical_records": {
+          "dental_vault": {
+            "active_version": "v2.1",
+            "history": [
+              {
+                "version": "v1.0",
+                "date": "2024-06-28",
+                "clinic": "Dentex",
+                "doctor": "Dr. T. Rao",
+                "finding": "Initial Cavity Check; Clear",
+                "treatments": "None"
+              },
+              {
+                "version": "v2.1",
+                "date": "2025-03-01",
+                "clinic": "SmilePro",
+                "doctor": "Dr. A. Mehta",
+                "finding": "Routine cleaning; No issues found",
+                "status": "Completed"
+              }
+            ]
+          },
+          "cardiovascular_matrix": {
+            "active_version": "v3.0",
+            "history": [
+              {
+                "version": "v1.0",
+                "date": "2026-01-10",
+                "avg_hr": 72,
+                "max_hr": 158,
+                "hrv": 44,
+                "ecg_lead_ii": "Mild Bradycardia",
+                "status": "Stress_Detected",
+                "notes": "Baseline reading"
+              },
+              {
+                "version": "v2.0",
+                "date": "2026-02-05",
+                "avg_hr": 71,
+                "max_hr": 165,
+                "hrv": 67,
+                "ecg_lead_ii": "Sinus Tachycardia noted during peak interval",
+                "status": "Stress_Detected",
+                "notes": "Post-workout recovery"
+              },
+              {
+                "version": "v3.0",
+                "date": "2026-02-28",
+                "avg_hr": 72,
+                "max_hr": 167,
+                "hrv": 50,
+                "ecg_lead_ii": "Optimal Recovery Rhythm",
+                "status": "Optimal",
+                "notes": "Post-travel fatigue"
+              }
+            ]
+          },
+          "fitness_milestones_deep": [
+            {
+              "activity": "5K Run",
+              "performance": {
+                "time": "21:38",
+                "pace": "6:22",
+                "cadence": 178
+              },
+              "physiological": {
+                "avg_hr": 165,
+                "cal_burned": 391
+              },
+              "date": "2026-02-08"
+            },
+            {
+              "activity": "Bench Press",
+              "performance": {
+                "max_rep": "110kg",
+                "sets": 3,
+                "volume_total": "2777kg"
+              },
+              "form_ai_score": 0.94,
+              "date": "2026-01-13"
+            },
+            {
+              "activity": "Deadlift",
+              "performance": {
+                "max_rep": "120kg",
+                "one_rep_max_est": "90kg"
+              },
+              "biomechanics": {
+                "hip_hinge_score": 0.88,
+                "spine_alignment": "Neutral"
+              },
+              "date": "2026-02-03"
+            }
+          ],
+          "medical_interventions": {
+            "surgeries": [
+              {
+                "type": "ACL Repair",
+                "year": 2020,
+                "hospital": "Fortis"
+              }
+            ],
+            "vaccinations": [
+              {
+                "type": "Covid-19",
+                "doses": 3,
+                "last_date": "2022-03-21"
+              },
+              {
+                "type": "Hepatitis B",
+                "status": "Completed"
+              },
+              {
+                "type": "Influenza",
+                "frequency": "Annual",
+                "last_dose": "2025-11-01"
+              }
+            ],
+            "scheduled_appointments": [
+              {
+                "date": "2026-06-07",
+                "specialty": "Dermatology",
+                "doctor": "Dr. T. Rao",
+                "reason": "Lab Results Review",
+                "location": "Apollo Hospitals",
+                "status": "Confirmed"
+              },
+              {
+                "date": "2026-04-25",
+                "specialty": "Neurology",
+                "doctor": "Dr. S. Ray",
+                "reason": "Annual Physical",
+                "location": "Aster CMI",
+                "status": "Confirmed"
+              },
+              {
+                "date": "2026-04-22",
+                "specialty": "Sports Medicine",
+                "doctor": "Dr. T. Rao",
+                "reason": "Lab Results Review",
+                "location": "Aster CMI",
+                "status": "Confirmed"
+              }
+            ]
+          }
+        }
+      }
+    },
+    {
+      "long_term_memory_supabase": {
+        "user_id": "NL-9987",
+        "metadata": {
+          "name": "Amit Rao",
+          "age": 46,
+          "gender": "male",
+          "dob": "1980-07-08",
+          "location": "Hauz Khas, Delhi",
+          "geo_coordinates": "28.5494\u00b0 N, 77.2001\u00b0 E",
+          "blood_group": "A+ve",
+          "emergency_contact": {
+            "name": "Ravi Rao",
+            "relation": "Partner",
+            "phone": "+91-98XXX-XXXXX",
+            "verified": true
+          },
+          "membership_tier": "Premium",
+          "loyalty_points": 15628,
+          "digital_twin_id": "DT-RA-9987-B"
+        },
+        "master_profile": {
+          "primary_goal": "Muscle Gain",
+          "secondary_goals": [
+            "Injury Prevention",
+            "Posture Correction",
+            "Lowering Resting Heart Rate",
+            "Metabolic Flexibility"
+          ],
+          "biological_vitals_baseline": {
+            "structural": {
+              "height_cm": 179.3,
+              "base_weight_kg": 76.9,
+              "body_fat_pct": 18.6,
+              "visceral_fat_rating": 3,
+              "skeletal_muscle_mass_kg": 32.7,
+              "bone_density_zscore": 1.1,
+              "bmi": 23.9
+            },
+            "metabolic": {
+              "basal_metabolic_rate_kcal": 1616,
+              "fasting_glucose_mgdl": 92,
+              "hba1c_pct": 5.3,
+              "insulin_sensitivity_index": 0.92,
+              "lipid_panel": {
+                "hdl": 62,
+                "ldl": 100,
+                "triglycerides": 171,
+                "total_cholesterol": 193
+              }
+            },
+            "respiratory_cardiac": {
+              "vo2_max": 40.6,
+              "resting_heart_rate_bpm": 75,
+              "lung_capacity_liters": 4.5,
+              "resting_bp": "122/84 mmHg",
+              "spo2_baseline_pct": 96,
+              "respiratory_rate_resting": 15
+            },
+            "biomarkers": {
+              "vitamin_d3_level": 53,
+              "b12_level": 789,
+              "hemoglobin_gdl": 14.1,
+              "iron_ferritin_ngml": 24,
+              "cortisol_morning_mcgdl": 16.6,
+              "testosterone_total_ngdl": 733,
+              "crp_level_mg_l": 2.6
+            },
+            "physical_performance": {
+              "grip_strength_kg": 62,
+              "vertical_jump_cm": 29,
+              "max_pushups_1min": 40
+            }
+          },
+          "allergies": [
+            {
+              "substance": "Soy",
+              "severity": "Moderate",
+              "symptoms": [
+                "Rhinitis",
+                "Rash"
+              ]
+            },
+            {
+              "substance": "Dairy",
+              "severity": "Mild",
+              "symptoms": [
+                "GI Distress"
+              ]
+            },
+            {
+              "substance": "Penicillin",
+              "severity": "High",
+              "alternative": "Clarithromycin"
+            }
+          ],
+          "preferences": {
+            "diet": {
+              "type": "Vegan",
+              "macronutrient_ratio": "40:30:30",
+              "intermittent_fasting": "16/8",
+              "prohibited_items": []
+            },
+            "workout": {
+              "time": "06:00 AM",
+              "environment": "Gym",
+              "rest_day": "Sunday",
+              "recovery_tools": [
+                "Cold Plunge",
+                "Ice Bath"
+              ]
+            },
+            "ai_interaction": {
+              "tone": "Conversational",
+              "verbosity": "High",
+              "proactive_alerts": true
+            },
+            "privacy": {
+              "encryption_level": "AES-256",
+              "zero_knowledge_sync": true,
+              "blockchain_hash_verification": true
+            }
+          }
+        },
+        "historical_records": {
+          "dental_vault": {
+            "active_version": "v2.1",
+            "history": [
+              {
+                "version": "v1.0",
+                "date": "2024-02-11",
+                "clinic": "Apex Dental",
+                "doctor": "Dr. A. Mehta",
+                "finding": "Crown placement required on molar 26",
+                "treatments": "None"
+              },
+              {
+                "version": "v2.1",
+                "date": "2025-07-16",
+                "clinic": "Apex Dental",
+                "doctor": "Dr. P. Nair",
+                "finding": "Mild Gingivitis; Sub-gingival scaling recommended",
+                "status": "Scheduled"
+              }
+            ]
+          },
+          "cardiovascular_matrix": {
+            "active_version": "v3.0",
+            "history": [
+              {
+                "version": "v1.0",
+                "date": "2026-01-10",
+                "avg_hr": 74,
+                "max_hr": 167,
+                "hrv": 68,
+                "ecg_lead_ii": "Sinus Tachycardia noted during peak interval",
+                "status": "Recovery_Confirmed",
+                "notes": "High-stress period"
+              },
+              {
+                "version": "v2.0",
+                "date": "2026-02-05",
+                "avg_hr": 80,
+                "max_hr": 172,
+                "hrv": 69,
+                "ecg_lead_ii": "Optimal Recovery Rhythm",
+                "status": "Baseline",
+                "notes": "Post-workout recovery"
+              },
+              {
+                "version": "v3.0",
+                "date": "2026-02-28",
+                "avg_hr": 67,
+                "max_hr": 160,
+                "hrv": 56,
+                "ecg_lead_ii": "Optimal Recovery Rhythm",
+                "status": "Recovery_Confirmed",
+                "notes": "High-stress period"
+              }
+            ]
+          },
+          "fitness_milestones_deep": [
+            {
+              "activity": "5K Run",
+              "performance": {
+                "time": "31:21",
+                "pace": "7:29",
+                "cadence": 168
+              },
+              "physiological": {
+                "avg_hr": 148,
+                "cal_burned": 332
+              },
+              "date": "2026-02-23"
+            },
+            {
+              "activity": "Bench Press",
+              "performance": {
+                "max_rep": "95kg",
+                "sets": 4,
+                "volume_total": "1280kg"
+              },
+              "form_ai_score": 0.93,
+              "date": "2026-02-18"
+            },
+            {
+              "activity": "Deadlift",
+              "performance": {
+                "max_rep": "140kg",
+                "one_rep_max_est": "155kg"
+              },
+              "biomechanics": {
+                "hip_hinge_score": 0.7,
+                "spine_alignment": "Slight Flexion"
+              },
+              "date": "2026-01-20"
+            }
+          ],
+          "medical_interventions": {
+            "surgeries": [
+              {
+                "type": "Tonsillectomy",
+                "year": 2015,
+                "hospital": "Manipal"
+              }
+            ],
+            "vaccinations": [
+              {
+                "type": "Covid-19",
+                "doses": 3,
+                "last_date": "2023-03-20"
+              },
+              {
+                "type": "Hepatitis B",
+                "status": "Completed"
+              },
+              {
+                "type": "Influenza",
+                "frequency": "Annual",
+                "last_dose": "2025-11-24"
+              }
+            ],
+            "scheduled_appointments": [
+              {
+                "date": "2026-05-06",
+                "specialty": "Dermatology",
+                "doctor": "Dr. B. Gupta",
+                "reason": "Routine Checkup",
+                "location": "Aster CMI",
+                "status": "Pending_Confirmation"
+              },
+              {
+                "date": "2026-05-15",
+                "specialty": "Cardiology",
+                "doctor": "Dr. M. Iyer",
+                "reason": "Follow-up",
+                "location": "Max Healthcare",
+                "status": "Confirmed"
+              }
+            ]
+          }
+        }
+      }
+    },
+    {
+      "long_term_memory_supabase": {
+        "user_id": "NL-9988",
+        "metadata": {
+          "name": "Pranav Sharma",
+          "age": 46,
+          "gender": "male",
+          "dob": "1980-03-10",
+          "location": "Bandra West, Mumbai",
+          "geo_coordinates": "19.0596\u00b0 N, 72.8295\u00b0 E",
+          "blood_group": "O+ve",
+          "emergency_contact": {
+            "name": "Anita Sharma",
+            "relation": "Partner",
+            "phone": "+91-98XXX-XXXXX",
+            "verified": true
+          },
+          "membership_tier": "Premium",
+          "loyalty_points": 10533,
+          "digital_twin_id": "DT-SH-9988-B"
+        },
+        "master_profile": {
+          "primary_goal": "Metabolic Health",
+          "secondary_goals": [
+            "Injury Prevention",
+            "Hormonal Balance",
+            "Lowering Resting Heart Rate",
+            "Mental Wellness"
+          ],
+          "biological_vitals_baseline": {
+            "structural": {
+              "height_cm": 184.2,
+              "base_weight_kg": 84.4,
+              "body_fat_pct": 13.7,
+              "visceral_fat_rating": 6,
+              "skeletal_muscle_mass_kg": 39.4,
+              "bone_density_zscore": 1.3,
+              "bmi": 24.9
+            },
+            "metabolic": {
+              "basal_metabolic_rate_kcal": 1835,
+              "fasting_glucose_mgdl": 101,
+              "hba1c_pct": 5.6,
+              "insulin_sensitivity_index": 0.77,
+              "lipid_panel": {
+                "hdl": 67,
+                "ldl": 99,
+                "triglycerides": 114,
+                "total_cholesterol": 172
+              }
+            },
+            "respiratory_cardiac": {
+              "vo2_max": 38.4,
+              "resting_heart_rate_bpm": 62,
+              "lung_capacity_liters": 4.4,
+              "resting_bp": "110/86 mmHg",
+              "spo2_baseline_pct": 97,
+              "respiratory_rate_resting": 14
+            },
+            "biomarkers": {
+              "vitamin_d3_level": 62,
+              "b12_level": 428,
+              "hemoglobin_gdl": 15.8,
+              "iron_ferritin_ngml": 50,
+              "cortisol_morning_mcgdl": 17.8,
+              "testosterone_total_ngdl": 384,
+              "crp_level_mg_l": 1.2
+            },
+            "physical_performance": {
+              "grip_strength_kg": 62,
+              "vertical_jump_cm": 58,
+              "max_pushups_1min": 62
+            }
+          },
+          "allergies": [],
+          "preferences": {
+            "diet": {
+              "type": "Mediterranean",
+              "macronutrient_ratio": "35:35:30",
+              "intermittent_fasting": "14/10",
+              "prohibited_items": [
+                "Alcohol",
+                "Red Meat",
+                "Refined Carbs"
+              ]
+            },
+            "workout": {
+              "time": "06:00 PM",
+              "environment": "Swimming Pool",
+              "rest_day": "Wednesday",
+              "recovery_tools": [
+                "Ice Bath"
+              ]
+            },
+            "ai_interaction": {
+              "tone": "Friendly/Motivational",
+              "verbosity": "Medium",
+              "proactive_alerts": true
+            },
+            "privacy": {
+              "encryption_level": "AES-256",
+              "zero_knowledge_sync": true,
+              "blockchain_hash_verification": false
+            }
+          }
+        },
+        "historical_records": {
+          "dental_vault": {
+            "active_version": "v2.1",
+            "history": [
+              {
+                "version": "v1.0",
+                "date": "2024-08-10",
+                "clinic": "Apex Dental",
+                "doctor": "Dr. R. Singh",
+                "finding": "Tooth sensitivity reported; Fluoride treatment applied",
+                "treatments": "None"
+              },
+              {
+                "version": "v2.1",
+                "date": "2025-08-27",
+                "clinic": "Dentex",
+                "doctor": "Dr. R. Singh",
+                "finding": "Early stage periodontitis detected; Deep cleaning advised",
+                "status": "Completed"
+              }
+            ]
+          },
+          "cardiovascular_matrix": {
+            "active_version": "v3.0",
+            "history": [
+              {
+                "version": "v1.0",
+                "date": "2026-01-10",
+                "avg_hr": 61,
+                "max_hr": 157,
+                "hrv": 74,
+                "ecg_lead_ii": "Normal Sinus Rhythm with occasional ectopic beats",
+                "status": "Baseline",
+                "notes": "Post-travel fatigue"
+              },
+              {
+                "version": "v2.0",
+                "date": "2026-02-05",
+                "avg_hr": 76,
+                "max_hr": 181,
+                "hrv": 42,
+                "ecg_lead_ii": "Optimal Recovery Rhythm",
+                "status": "Optimal",
+                "notes": "Optimal week"
+              },
+              {
+                "version": "v3.0",
+                "date": "2026-02-28",
+                "avg_hr": 63,
+                "max_hr": 161,
+                "hrv": 69,
+                "ecg_lead_ii": "Optimal Recovery Rhythm",
+                "status": "Baseline",
+                "notes": "Baseline reading"
+              }
+            ]
+          },
+          "fitness_milestones_deep": [
+            {
+              "activity": "5K Run",
+              "performance": {
+                "time": "20:17",
+                "pace": "6:15",
+                "cadence": 179
+              },
+              "physiological": {
+                "avg_hr": 174,
+                "cal_burned": 425
+              },
+              "date": "2026-02-09"
+            },
+            {
+              "activity": "Bench Press",
+              "performance": {
+                "max_rep": "95kg",
+                "sets": 4,
+                "volume_total": "1317kg"
+              },
+              "form_ai_score": 0.84,
+              "date": "2026-01-21"
+            },
+            {
+              "activity": "Deadlift",
+              "performance": {
+                "max_rep": "100kg",
+                "one_rep_max_est": "155kg"
+              },
+              "biomechanics": {
+                "hip_hinge_score": 0.75,
+                "spine_alignment": "Slight Flexion"
+              },
+              "date": "2026-01-22"
+            }
+          ],
+          "medical_interventions": {
+            "surgeries": [],
+            "vaccinations": [
+              {
+                "type": "Covid-19",
+                "doses": 3,
+                "last_date": "2022-12-18"
+              },
+              {
+                "type": "Hepatitis B",
+                "status": "Completed"
+              },
+              {
+                "type": "Influenza",
+                "frequency": "Annual",
+                "last_dose": "2025-09-09"
+              }
+            ],
+            "scheduled_appointments": [
+              {
+                "date": "2026-05-29",
+                "specialty": "Dentist",
+                "doctor": "Dr. K. Verma",
+                "reason": "Consultation",
+                "location": "Manipal Hospitals",
+                "status": "Scheduled"
+              },
+              {
+                "date": "2026-04-13",
+                "specialty": "Sports Medicine",
+                "doctor": "Dr. B. Gupta",
+                "reason": "Consultation",
+                "location": "Manipal Hospitals",
+                "status": "Confirmed"
+              }
+            ]
+          }
+        }
+      }
+    },
+    {
+      "long_term_memory_supabase": {
+        "user_id": "NL-9989",
+        "metadata": {
+          "name": "Nikhil Patel",
+          "age": 23,
+          "gender": "male",
+          "dob": "2003-09-10",
+          "location": "Hauz Khas, Delhi",
+          "geo_coordinates": "28.5494\u00b0 N, 77.2001\u00b0 E",
+          "blood_group": "AB-ve",
+          "emergency_contact": {
+            "name": "Sunita Patel",
+            "relation": "Partner",
+            "phone": "+91-98XXX-XXXXX",
+            "verified": true
+          },
+          "membership_tier": "Standard",
+          "loyalty_points": 16899,
+          "digital_twin_id": "DT-PA-9989-B"
+        },
+        "master_profile": {
+          "primary_goal": "Flexibility & Mobility",
+          "secondary_goals": [
+            "Hormonal Balance",
+            "Sleep Quality",
+            "Injury Prevention",
+            "Lowering Resting Heart Rate"
+          ],
+          "biological_vitals_baseline": {
+            "structural": {
+              "height_cm": 180.5,
+              "base_weight_kg": 67.5,
+              "body_fat_pct": 11.8,
+              "visceral_fat_rating": 9,
+              "skeletal_muscle_mass_kg": 31.7,
+              "bone_density_zscore": 0.6,
+              "bmi": 20.7
+            },
+            "metabolic": {
+              "basal_metabolic_rate_kcal": 1440,
+              "fasting_glucose_mgdl": 91,
+              "hba1c_pct": 5.8,
+              "insulin_sensitivity_index": 0.86,
+              "lipid_panel": {
+                "hdl": 39,
+                "ldl": 76,
+                "triglycerides": 104,
+                "total_cholesterol": 142
+              }
+            },
+            "respiratory_cardiac": {
+              "vo2_max": 47.2,
+              "resting_heart_rate_bpm": 55,
+              "lung_capacity_liters": 6.5,
+              "resting_bp": "109/76 mmHg",
+              "spo2_baseline_pct": 98,
+              "respiratory_rate_resting": 16
+            },
+            "biomarkers": {
+              "vitamin_d3_level": 48,
+              "b12_level": 296,
+              "hemoglobin_gdl": 15.2,
+              "iron_ferritin_ngml": 30,
+              "cortisol_morning_mcgdl": 16.1,
+              "testosterone_total_ngdl": 355,
+              "crp_level_mg_l": 2.5
+            },
+            "physical_performance": {
+              "grip_strength_kg": 39,
+              "vertical_jump_cm": 43,
+              "max_pushups_1min": 51
+            }
+          },
+          "allergies": [
+            {
+              "substance": "Penicillin",
+              "severity": "High",
+              "alternative": "Clarithromycin"
+            }
+          ],
+          "preferences": {
+            "diet": {
+              "type": "Balanced",
+              "macronutrient_ratio": "50:25:25",
+              "intermittent_fasting": "14/10",
+              "prohibited_items": [
+                "Red Meat",
+                "Processed Sugar",
+                "Eggs"
+              ]
+            },
+            "workout": {
+              "time": "12:00 PM",
+              "environment": "Home",
+              "rest_day": "No fixed rest day",
+              "recovery_tools": [
+                "Massage Gun",
+                "Yoga Mat",
+                "Foam Roller"
+              ]
+            },
+            "ai_interaction": {
+              "tone": "Friendly/Motivational",
+              "verbosity": "Medium",
+              "proactive_alerts": false
+            },
+            "privacy": {
+              "encryption_level": "AES-256",
+              "zero_knowledge_sync": true,
+              "blockchain_hash_verification": false
+            }
+          }
+        },
+        "historical_records": {
+          "dental_vault": {
+            "active_version": "v2.1",
+            "history": [
+              {
+                "version": "v1.0",
+                "date": "2024-06-05",
+                "clinic": "City Dental",
+                "doctor": "Dr. S. Ray",
+                "finding": "Crown placement required on molar 26",
+                "treatments": "None"
+              },
+              {
+                "version": "v2.1",
+                "date": "2025-11-17",
+                "clinic": "Apex Dental",
+                "doctor": "Dr. R. Singh",
+                "finding": "Mild Gingivitis; Sub-gingival scaling recommended",
+                "status": "Completed"
+              }
+            ]
+          },
+          "cardiovascular_matrix": {
+            "active_version": "v3.0",
+            "history": [
+              {
+                "version": "v1.0",
+                "date": "2026-01-10",
+                "avg_hr": 69,
+                "max_hr": 156,
+                "hrv": 74,
+                "ecg_lead_ii": "Sinus Tachycardia noted during peak interval",
+                "status": "Optimal",
+                "notes": "High-stress period"
+              },
+              {
+                "version": "v2.0",
+                "date": "2026-02-05",
+                "avg_hr": 79,
+                "max_hr": 183,
+                "hrv": 64,
+                "ecg_lead_ii": "Normal Sinus Rhythm with occasional ectopic beats",
+                "status": "Stress_Detected",
+                "notes": "High-stress period"
+              },
+              {
+                "version": "v3.0",
+                "date": "2026-02-28",
+                "avg_hr": 74,
+                "max_hr": 173,
+                "hrv": 62,
+                "ecg_lead_ii": "Optimal Recovery Rhythm",
+                "status": "Elevated",
+                "notes": "Optimal week"
+              }
+            ]
+          },
+          "fitness_milestones_deep": [
+            {
+              "activity": "5K Run",
+              "performance": {
+                "time": "25:11",
+                "pace": "7:04",
+                "cadence": 160
+              },
+              "physiological": {
+                "avg_hr": 145,
+                "cal_burned": 384
+              },
+              "date": "2026-01-29"
+            },
+            {
+              "activity": "Bench Press",
+              "performance": {
+                "max_rep": "100kg",
+                "sets": 4,
+                "volume_total": "1333kg"
+              },
+              "form_ai_score": 0.78,
+              "date": "2026-02-15"
+            },
+            {
+              "activity": "Deadlift",
+              "performance": {
+                "max_rep": "120kg",
+                "one_rep_max_est": "155kg"
+              },
+              "biomechanics": {
+                "hip_hinge_score": 0.72,
+                "spine_alignment": "Neutral"
+              },
+              "date": "2026-03-01"
+            }
+          ],
+          "medical_interventions": {
+            "surgeries": [
+              {
+                "type": "Tonsillectomy",
+                "year": 2015,
+                "hospital": "Manipal"
+              }
+            ],
+            "vaccinations": [
+              {
+                "type": "Covid-19",
+                "doses": 3,
+                "last_date": "2022-08-03"
+              },
+              {
+                "type": "Hepatitis B",
+                "status": "Completed"
+              },
+              {
+                "type": "Influenza",
+                "frequency": "Annual",
+                "last_dose": "2025-10-09"
+              }
+            ],
+            "scheduled_appointments": [
+              {
+                "date": "2026-06-02",
+                "specialty": "Dermatology",
+                "doctor": "Dr. M. Iyer",
+                "reason": "Quarterly Performance Review",
+                "location": "Manipal Hospitals",
+                "status": "Confirmed"
+              },
+              {
+                "date": "2026-04-02",
+                "specialty": "Dentist",
+                "doctor": "Dr. A. Mehta",
+                "reason": "Quarterly Performance Review",
+                "location": "Narayana Health",
+                "status": "Scheduled"
+              }
+            ]
+          }
+        }
+      }
+    },
+    {
+      "long_term_memory_supabase": {
+        "user_id": "NL-9990",
+        "metadata": {
+          "name": "Priya Nair",
+          "age": 25,
+          "gender": "female",
+          "dob": "2001-07-28",
+          "location": "Sector 44, Gurugram",
+          "geo_coordinates": "28.4595\u00b0 N, 77.0266\u00b0 E",
+          "blood_group": "AB+ve",
+          "emergency_contact": {
+            "name": "Ravi Nair",
+            "relation": "Sibling",
+            "phone": "+91-98XXX-XXXXX",
+            "verified": true
+          },
+          "membership_tier": "Pro",
+          "loyalty_points": 23608,
+          "digital_twin_id": "DT-NA-9990-B"
+        },
+        "master_profile": {
+          "primary_goal": "Stress Reduction",
+          "secondary_goals": [
+            "Hormonal Balance",
+            "Core Strength",
+            "Metabolic Flexibility",
+            "Mental Wellness"
+          ],
+          "biological_vitals_baseline": {
+            "structural": {
+              "height_cm": 156.5,
+              "base_weight_kg": 57.4,
+              "body_fat_pct": 24.3,
+              "visceral_fat_rating": 7,
+              "skeletal_muscle_mass_kg": 26.3,
+              "bone_density_zscore": 1.6,
+              "bmi": 23.4
+            },
+            "metabolic": {
+              "basal_metabolic_rate_kcal": 2067,
+              "fasting_glucose_mgdl": 82,
+              "hba1c_pct": 5.5,
+              "insulin_sensitivity_index": 0.66,
+              "lipid_panel": {
+                "hdl": 70,
+                "ldl": 140,
+                "triglycerides": 117,
+                "total_cholesterol": 152
+              }
+            },
+            "respiratory_cardiac": {
+              "vo2_max": 31.5,
+              "resting_heart_rate_bpm": 66,
+              "lung_capacity_liters": 6.2,
+              "resting_bp": "128/82 mmHg",
+              "spo2_baseline_pct": 99,
+              "respiratory_rate_resting": 12
+            },
+            "biomarkers": {
+              "vitamin_d3_level": 21,
+              "b12_level": 388,
+              "hemoglobin_gdl": 14.1,
+              "iron_ferritin_ngml": 154,
+              "cortisol_morning_mcgdl": 15.7,
+              "testosterone_total_ngdl": 32,
+              "crp_level_mg_l": 3.3
+            },
+            "physical_performance": {
+              "grip_strength_kg": 57,
+              "vertical_jump_cm": 28,
+              "max_pushups_1min": 27
+            }
+          },
+          "allergies": [
+            {
+              "substance": "Dairy",
+              "severity": "Mild",
+              "symptoms": [
+                "GI Distress"
+              ]
+            },
+            {
+              "substance": "Dust Mites",
+              "severity": "Moderate",
+              "symptoms": [
+                "Rhinitis"
+              ]
+            },
+            {
+              "substance": "Peanuts",
+              "severity": "Anaphylactic",
+              "last_reaction": "2015"
+            }
+          ],
+          "preferences": {
+            "diet": {
+              "type": "Intermittent Fasting Only",
+              "macronutrient_ratio": "35:35:30",
+              "intermittent_fasting": "16/8",
+              "prohibited_items": [
+                "Fried Food",
+                "Alcohol",
+                "Red Meat"
+              ]
+            },
+            "workout": {
+              "time": "06:00 PM",
+              "environment": "Mixed",
+              "rest_day": "No fixed rest day",
+              "recovery_tools": [
+                "Ice Bath"
+              ]
+            },
+            "ai_interaction": {
+              "tone": "Clinical/Precise",
+              "verbosity": "High",
+              "proactive_alerts": false
+            },
+            "privacy": {
+              "encryption_level": "AES-256",
+              "zero_knowledge_sync": true,
+              "blockchain_hash_verification": false
+            }
+          }
+        },
+        "historical_records": {
+          "dental_vault": {
+            "active_version": "v2.1",
+            "history": [
+              {
+                "version": "v1.0",
+                "date": "2024-07-31",
+                "clinic": "Dentex",
+                "doctor": "Dr. B. Gupta",
+                "finding": "Crown placement required on molar 26",
+                "treatments": "None"
+              },
+              {
+                "version": "v2.1",
+                "date": "2025-08-22",
+                "clinic": "Apex Dental",
+                "doctor": "Dr. M. Iyer",
+                "finding": "Crown placement required on molar 26",
+                "status": "Pending"
+              }
+            ]
+          },
+          "cardiovascular_matrix": {
+            "active_version": "v3.0",
+            "history": [
+              {
+                "version": "v1.0",
+                "date": "2026-01-10",
+                "avg_hr": 65,
+                "max_hr": 159,
+                "hrv": 53,
+                "ecg_lead_ii": "Normal Sinus Rhythm with occasional ectopic beats",
+                "status": "Optimal",
+                "notes": "High-stress period"
+              },
+              {
+                "version": "v2.0",
+                "date": "2026-02-05",
+                "avg_hr": 62,
+                "max_hr": 154,
+                "hrv": 64,
+                "ecg_lead_ii": "Normal Sinus Rhythm",
+                "status": "Baseline",
+                "notes": "Post-workout recovery"
+              },
+              {
+                "version": "v3.0",
+                "date": "2026-02-28",
+                "avg_hr": 75,
+                "max_hr": 182,
+                "hrv": 47,
+                "ecg_lead_ii": "Optimal Recovery Rhythm",
+                "status": "Elevated",
+                "notes": "Post-travel fatigue"
+              }
+            ]
+          },
+          "fitness_milestones_deep": [
+            {
+              "activity": "5K Run",
+              "performance": {
+                "time": "34:47",
+                "pace": "4:55",
+                "cadence": 157
+              },
+              "physiological": {
+                "avg_hr": 162,
+                "cal_burned": 477
+              },
+              "date": "2026-02-20"
+            },
+            {
+              "activity": "Bench Press",
+              "performance": {
+                "max_rep": "95kg",
+                "sets": 4,
+                "volume_total": "3279kg"
+              },
+              "form_ai_score": 0.79,
+              "date": "2026-01-01"
+            },
+            {
+              "activity": "Deadlift",
+              "performance": {
+                "max_rep": "120kg",
+                "one_rep_max_est": "130kg"
+              },
+              "biomechanics": {
+                "hip_hinge_score": 0.91,
+                "spine_alignment": "Optimal"
+              },
+              "date": "2026-02-12"
+            }
+          ],
+          "medical_interventions": {
+            "surgeries": [
+              {
+                "type": "Tonsillectomy",
+                "year": 2015,
+                "hospital": "Manipal"
+              }
+            ],
+            "vaccinations": [
+              {
+                "type": "Covid-19",
+                "doses": 2,
+                "last_date": "2022-04-21"
+              },
+              {
+                "type": "Hepatitis B",
+                "status": "Completed"
+              },
+              {
+                "type": "Influenza",
+                "frequency": "Annual",
+                "last_dose": "2025-11-10"
+              }
+            ],
+            "scheduled_appointments": [
+              {
+                "date": "2026-04-02",
+                "specialty": "General Physician",
+                "doctor": "Dr. B. Gupta",
+                "reason": "Follow-up",
+                "location": "Columbia Asia",
+                "status": "Confirmed"
+              },
+              {
+                "date": "2026-05-22",
+                "specialty": "Sports Medicine",
+                "doctor": "Dr. B. Gupta",
+                "reason": "Follow-up",
+                "location": "Manipal Hospitals",
+                "status": "Confirmed"
+              }
+            ]
+          }
+        }
+      }
+    },
+    {
+      "long_term_memory_supabase": {
+        "user_id": "NL-9991",
+        "metadata": {
+          "name": "Rohan Rao",
+          "age": 45,
+          "gender": "male",
+          "dob": "1981-02-14",
+          "location": "Bandra West, Mumbai",
+          "geo_coordinates": "19.0596\u00b0 N, 72.8295\u00b0 E",
+          "blood_group": "AB+ve",
+          "emergency_contact": {
+            "name": "Anita Rao",
+            "relation": "Parent",
+            "phone": "+91-98XXX-XXXXX",
+            "verified": true
+          },
+          "membership_tier": "Premium",
+          "loyalty_points": 18175,
+          "digital_twin_id": "DT-RA-9991-B"
+        },
+        "master_profile": {
+          "primary_goal": "Cardiovascular Health",
+          "secondary_goals": [
+            "Posture Correction",
+            "Hypertrophy",
+            "Sleep Quality",
+            "Hormonal Balance"
+          ],
+          "biological_vitals_baseline": {
+            "structural": {
+              "height_cm": 177.5,
+              "base_weight_kg": 80.8,
+              "body_fat_pct": 19.5,
+              "visceral_fat_rating": 6,
+              "skeletal_muscle_mass_kg": 38.2,
+              "bone_density_zscore": 2.0,
+              "bmi": 25.6
+            },
+            "metabolic": {
+              "basal_metabolic_rate_kcal": 1568,
+              "fasting_glucose_mgdl": 86,
+              "hba1c_pct": 6.1,
+              "insulin_sensitivity_index": 0.98,
+              "lipid_panel": {
+                "hdl": 56,
+                "ldl": 108,
+                "triglycerides": 177,
+                "total_cholesterol": 154
+              }
+            },
+            "respiratory_cardiac": {
+              "vo2_max": 47.0,
+              "resting_heart_rate_bpm": 51,
+              "lung_capacity_liters": 5.1,
+              "resting_bp": "117/79 mmHg",
+              "spo2_baseline_pct": 96,
+              "respiratory_rate_resting": 13
+            },
+            "biomarkers": {
+              "vitamin_d3_level": 41,
+              "b12_level": 621,
+              "hemoglobin_gdl": 15.6,
+              "iron_ferritin_ngml": 77,
+              "cortisol_morning_mcgdl": 17.5,
+              "testosterone_total_ngdl": 859,
+              "crp_level_mg_l": 0.8
+            },
+            "physical_performance": {
+              "grip_strength_kg": 53,
+              "vertical_jump_cm": 58,
+              "max_pushups_1min": 53
+            }
+          },
+          "allergies": [
+            {
+              "substance": "Dust Mites",
+              "severity": "Moderate",
+              "symptoms": [
+                "Rhinitis"
+              ]
+            }
+          ],
+          "preferences": {
+            "diet": {
+              "type": "Paleo",
+              "macronutrient_ratio": "40:30:30",
+              "intermittent_fasting": "18/6",
+              "prohibited_items": []
+            },
+            "workout": {
+              "time": "07:00 AM",
+              "environment": "Swimming Pool",
+              "rest_day": "Sunday",
+              "recovery_tools": [
+                "Massage Gun",
+                "Yoga Mat",
+                "Ice Bath",
+                "Sauna"
+              ]
+            },
+            "ai_interaction": {
+              "tone": "Clinical/Precise",
+              "verbosity": "Low",
+              "proactive_alerts": true
+            },
+            "privacy": {
+              "encryption_level": "AES-256",
+              "zero_knowledge_sync": true,
+              "blockchain_hash_verification": false
+            }
+          }
+        },
+        "historical_records": {
+          "dental_vault": {
+            "active_version": "v2.1",
+            "history": [
+              {
+                "version": "v1.0",
+                "date": "2024-08-14",
+                "clinic": "SmilePro",
+                "doctor": "Dr. R. Singh",
+                "finding": "Hairline fracture on incisor 11; Monitoring required",
+                "treatments": "None"
+              },
+              {
+                "version": "v2.1",
+                "date": "2025-12-20",
+                "clinic": "SmilePro",
+                "doctor": "Dr. B. Gupta",
+                "finding": "Routine cleaning; No issues found",
+                "status": "Completed"
+              }
+            ]
+          },
+          "cardiovascular_matrix": {
+            "active_version": "v3.0",
+            "history": [
+              {
+                "version": "v1.0",
+                "date": "2026-01-10",
+                "avg_hr": 79,
+                "max_hr": 185,
+                "hrv": 62,
+                "ecg_lead_ii": "Sinus Tachycardia noted during peak interval",
+                "status": "Baseline",
+                "notes": "High-stress period"
+              },
+              {
+                "version": "v2.0",
+                "date": "2026-02-05",
+                "avg_hr": 67,
+                "max_hr": 166,
+                "hrv": 47,
+                "ecg_lead_ii": "Optimal Recovery Rhythm",
+                "status": "Baseline",
+                "notes": "Post-travel fatigue"
+              },
+              {
+                "version": "v3.0",
+                "date": "2026-02-28",
+                "avg_hr": 74,
+                "max_hr": 168,
+                "hrv": 38,
+                "ecg_lead_ii": "Normal Sinus Rhythm with occasional ectopic beats",
+                "status": "Stress_Detected",
+                "notes": "Post-workout recovery"
+              }
+            ]
+          },
+          "fitness_milestones_deep": [
+            {
+              "activity": "5K Run",
+              "performance": {
+                "time": "30:54",
+                "pace": "6:06",
+                "cadence": 162
+              },
+              "physiological": {
+                "avg_hr": 169,
+                "cal_burned": 426
+              },
+              "date": "2026-01-23"
+            },
+            {
+              "activity": "Bench Press",
+              "performance": {
+                "max_rep": "85kg",
+                "sets": 5,
+                "volume_total": "2409kg"
+              },
+              "form_ai_score": 0.73,
+              "date": "2026-02-23"
+            },
+            {
+              "activity": "Deadlift",
+              "performance": {
+                "max_rep": "140kg",
+                "one_rep_max_est": "130kg"
+              },
+              "biomechanics": {
+                "hip_hinge_score": 0.7,
+                "spine_alignment": "Optimal"
+              },
+              "date": "2026-02-19"
+            }
+          ],
+          "medical_interventions": {
+            "surgeries": [],
+            "vaccinations": [
+              {
+                "type": "Covid-19",
+                "doses": 3,
+                "last_date": "2022-11-03"
+              },
+              {
+                "type": "Hepatitis B",
+                "status": "Completed"
+              },
+              {
+                "type": "Influenza",
+                "frequency": "Annual",
+                "last_dose": "2025-11-27"
+              }
+            ],
+            "scheduled_appointments": [
+              {
+                "date": "2026-03-20",
+                "specialty": "General Physician",
+                "doctor": "Dr. R. Singh",
+                "reason": "Routine Checkup",
+                "location": "Columbia Asia",
+                "status": "Scheduled"
+              },
+              {
+                "date": "2026-06-03",
+                "specialty": "Dermatology",
+                "doctor": "Dr. R. Singh",
+                "reason": "Annual Physical",
+                "location": "Fortis",
+                "status": "Confirmed"
+              },
+              {
+                "date": "2026-03-26",
+                "specialty": "Cardiology",
+                "doctor": "Dr. R. Singh",
+                "reason": "Lab Results Review",
+                "location": "Narayana Health",
+                "status": "Confirmed"
+              }
+            ]
+          }
+        }
+      }
+    },
+    {
+      "long_term_memory_supabase": {
+        "user_id": "NL-9992",
+        "metadata": {
+          "name": "Sneha Gupta",
+          "age": 51,
+          "gender": "female",
+          "dob": "1975-12-10",
+          "location": "Koregaon Park, Pune",
+          "geo_coordinates": "18.5362\u00b0 N, 73.8944\u00b0 E",
+          "blood_group": "O-ve",
+          "emergency_contact": {
+            "name": "Deepa Gupta",
+            "relation": "Spouse",
+            "phone": "+91-98XXX-XXXXX",
+            "verified": true
+          },
+          "membership_tier": "Pro",
+          "loyalty_points": 17009,
+          "digital_twin_id": "DT-GU-9992-B"
+        },
+        "master_profile": {
+          "primary_goal": "Weight Loss",
+          "secondary_goals": [
+            "Hypertrophy",
+            "Injury Prevention",
+            "Mental Wellness",
+            "Core Strength"
+          ],
+          "biological_vitals_baseline": {
+            "structural": {
+              "height_cm": 167.9,
+              "base_weight_kg": 62.1,
+              "body_fat_pct": 24.3,
+              "visceral_fat_rating": 4,
+              "skeletal_muscle_mass_kg": 32.0,
+              "bone_density_zscore": 0.6,
+              "bmi": 22.0
+            },
+            "metabolic": {
+              "basal_metabolic_rate_kcal": 2074,
+              "fasting_glucose_mgdl": 94,
+              "hba1c_pct": 5.2,
+              "insulin_sensitivity_index": 0.88,
+              "lipid_panel": {
+                "hdl": 39,
+                "ldl": 72,
+                "triglycerides": 136,
+                "total_cholesterol": 191
+              }
+            },
+            "respiratory_cardiac": {
+              "vo2_max": 41.3,
+              "resting_heart_rate_bpm": 65,
+              "lung_capacity_liters": 5.0,
+              "resting_bp": "125/72 mmHg",
+              "spo2_baseline_pct": 96,
+              "respiratory_rate_resting": 15
+            },
+            "biomarkers": {
+              "vitamin_d3_level": 42,
+              "b12_level": 644,
+              "hemoglobin_gdl": 13.3,
+              "iron_ferritin_ngml": 133,
+              "cortisol_morning_mcgdl": 17.4,
+              "testosterone_total_ngdl": 38,
+              "crp_level_mg_l": 2.7
+            },
+            "physical_performance": {
+              "grip_strength_kg": 32,
+              "vertical_jump_cm": 56,
+              "max_pushups_1min": 23
+            }
+          },
+          "allergies": [
+            {
+              "substance": "Tree Nuts",
+              "severity": "Anaphylactic",
+              "last_reaction": "2020"
+            },
+            {
+              "substance": "Penicillin",
+              "severity": "High",
+              "alternative": "Clarithromycin"
+            },
+            {
+              "substance": "Gluten",
+              "severity": "Mild",
+              "symptoms": [
+                "Bloating",
+                "Fatigue"
+              ]
+            }
+          ],
+          "preferences": {
+            "diet": {
+              "type": "Paleo",
+              "macronutrient_ratio": "45:25:30",
+              "intermittent_fasting": "14/10",
+              "prohibited_items": []
+            },
+            "workout": {
+              "time": "06:00 AM",
+              "environment": "Home",
+              "rest_day": "Wednesday",
+              "recovery_tools": [
+                "Compression Boots",
+                "Ice Bath",
+                "Massage Gun",
+                "Sauna"
+              ]
+            },
+            "ai_interaction": {
+              "tone": "Empathetic",
+              "verbosity": "High",
+              "proactive_alerts": false
+            },
+            "privacy": {
+              "encryption_level": "AES-256",
+              "zero_knowledge_sync": true,
+              "blockchain_hash_verification": true
+            }
+          }
+        },
+        "historical_records": {
+          "dental_vault": {
+            "active_version": "v2.1",
+            "history": [
+              {
+                "version": "v1.0",
+                "date": "2024-05-21",
+                "clinic": "Apex Dental",
+                "doctor": "Dr. S. Ray",
+                "finding": "Tooth sensitivity reported; Fluoride treatment applied",
+                "treatments": "None"
+              },
+              {
+                "version": "v2.1",
+                "date": "2025-02-16",
+                "clinic": "Apex Dental",
+                "doctor": "Dr. K. Verma",
+                "finding": "Initial Cavity Check; Clear",
+                "status": "Scheduled"
+              }
+            ]
+          },
+          "cardiovascular_matrix": {
+            "active_version": "v3.0",
+            "history": [
+              {
+                "version": "v1.0",
+                "date": "2026-01-10",
+                "avg_hr": 75,
+                "max_hr": 179,
+                "hrv": 44,
+                "ecg_lead_ii": "Mild Bradycardia",
+                "status": "Recovery_Confirmed",
+                "notes": "Post-workout recovery"
+              },
+              {
+                "version": "v2.0",
+                "date": "2026-02-05",
+                "avg_hr": 66,
+                "max_hr": 165,
+                "hrv": 61,
+                "ecg_lead_ii": "Mild Bradycardia",
+                "status": "Stress_Detected",
+                "notes": "Post-travel fatigue"
+              },
+              {
+                "version": "v3.0",
+                "date": "2026-02-28",
+                "avg_hr": 71,
+                "max_hr": 173,
+                "hrv": 44,
+                "ecg_lead_ii": "Optimal Recovery Rhythm",
+                "status": "Optimal",
+                "notes": "Optimal week"
+              }
+            ]
+          },
+          "fitness_milestones_deep": [
+            {
+              "activity": "5K Run",
+              "performance": {
+                "time": "25:08",
+                "pace": "7:13",
+                "cadence": 157
+              },
+              "physiological": {
+                "avg_hr": 158,
+                "cal_burned": 430
+              },
+              "date": "2026-01-14"
+            },
+            {
+              "activity": "Bench Press",
+              "performance": {
+                "max_rep": "80kg",
+                "sets": 4,
+                "volume_total": "1804kg"
+              },
+              "form_ai_score": 0.92,
+              "date": "2026-02-08"
+            },
+            {
+              "activity": "Deadlift",
+              "performance": {
+                "max_rep": "80kg",
+                "one_rep_max_est": "130kg"
+              },
+              "biomechanics": {
+                "hip_hinge_score": 0.91,
+                "spine_alignment": "Neutral"
+              },
+              "date": "2026-01-09"
+            }
+          ],
+          "medical_interventions": {
+            "surgeries": [],
+            "vaccinations": [
+              {
+                "type": "Covid-19",
+                "doses": 2,
+                "last_date": "2023-08-08"
+              },
+              {
+                "type": "Hepatitis B",
+                "status": "Completed"
+              },
+              {
+                "type": "Influenza",
+                "frequency": "Annual",
+                "last_dose": "2025-10-11"
+              }
+            ],
+            "scheduled_appointments": [
+              {
+                "date": "2026-04-15",
+                "specialty": "Orthopedics",
+                "doctor": "Dr. S. Ray",
+                "reason": "Annual Physical",
+                "location": "Narayana Health",
+                "status": "Scheduled"
+              },
+              {
+                "date": "2026-03-15",
+                "specialty": "Neurology",
+                "doctor": "Dr. P. Nair",
+                "reason": "Consultation",
+                "location": "Columbia Asia",
+                "status": "Scheduled"
+              },
+              {
+                "date": "2026-04-05",
+                "specialty": "Dentist",
+                "doctor": "Dr. K. Verma",
+                "reason": "Routine Checkup",
+                "location": "Max Healthcare",
+                "status": "Confirmed"
+              }
+            ]
+          }
+        }
+      }
+    },
+    {
+      "long_term_memory_supabase": {
+        "user_id": "NL-9993",
+        "metadata": {
+          "name": "Divya Joshi",
+          "age": 34,
+          "gender": "female",
+          "dob": "1992-07-24",
+          "location": "Bandra West, Mumbai",
+          "geo_coordinates": "19.0596\u00b0 N, 72.8295\u00b0 E",
+          "blood_group": "AB+ve",
+          "emergency_contact": {
+            "name": "Mohan Joshi",
+            "relation": "Partner",
+            "phone": "+91-98XXX-XXXXX",
+            "verified": true
+          },
+          "membership_tier": "Pro",
+          "loyalty_points": 9451,
+          "digital_twin_id": "DT-JO-9993-B"
+        },
+        "master_profile": {
+          "primary_goal": "Endurance Optimization",
+          "secondary_goals": [
+            "Hypertrophy",
+            "Sleep Quality",
+            "Injury Prevention",
+            "Fat Loss"
+          ],
+          "biological_vitals_baseline": {
+            "structural": {
+              "height_cm": 160.2,
+              "base_weight_kg": 65.7,
+              "body_fat_pct": 29.8,
+              "visceral_fat_rating": 4,
+              "skeletal_muscle_mass_kg": 32.6,
+              "bone_density_zscore": 0.7,
+              "bmi": 25.6
+            },
+            "metabolic": {
+              "basal_metabolic_rate_kcal": 1840,
+              "fasting_glucose_mgdl": 81,
+              "hba1c_pct": 5.2,
+              "insulin_sensitivity_index": 0.89,
+              "lipid_panel": {
+                "hdl": 69,
+                "ldl": 132,
+                "triglycerides": 160,
+                "total_cholesterol": 179
+              }
+            },
+            "respiratory_cardiac": {
+              "vo2_max": 35.4,
+              "resting_heart_rate_bpm": 65,
+              "lung_capacity_liters": 3.9,
+              "resting_bp": "110/70 mmHg",
+              "spo2_baseline_pct": 99,
+              "respiratory_rate_resting": 16
+            },
+            "biomarkers": {
+              "vitamin_d3_level": 23,
+              "b12_level": 275,
+              "hemoglobin_gdl": 11.3,
+              "iron_ferritin_ngml": 34,
+              "cortisol_morning_mcgdl": 19.4,
+              "testosterone_total_ngdl": 38,
+              "crp_level_mg_l": 2.0
+            },
+            "physical_performance": {
+              "grip_strength_kg": 28,
+              "vertical_jump_cm": 34,
+              "max_pushups_1min": 37
+            }
+          },
+          "allergies": [
+            {
+              "substance": "Dust Mites",
+              "severity": "Moderate",
+              "symptoms": [
+                "Rhinitis"
+              ]
+            },
+            {
+              "substance": "Gluten",
+              "severity": "Mild",
+              "symptoms": [
+                "Bloating",
+                "Fatigue"
+              ]
+            }
+          ],
+          "preferences": {
+            "diet": {
+              "type": "Vegan",
+              "macronutrient_ratio": "35:35:30",
+              "intermittent_fasting": "None",
+              "prohibited_items": [
+                "Alcohol",
+                "Eggs"
+              ]
+            },
+            "workout": {
+              "time": "05:30 AM",
+              "environment": "CrossFit Box",
+              "rest_day": "No fixed rest day",
+              "recovery_tools": [
+                "Cold Plunge",
+                "Sauna"
+              ]
+            },
+            "ai_interaction": {
+              "tone": "Empathetic",
+              "verbosity": "High",
+              "proactive_alerts": true
+            },
+            "privacy": {
+              "encryption_level": "AES-256",
+              "zero_knowledge_sync": true,
+              "blockchain_hash_verification": false
+            }
+          }
+        },
+        "historical_records": {
+          "dental_vault": {
+            "active_version": "v2.1",
+            "history": [
+              {
+                "version": "v1.0",
+                "date": "2024-07-07",
+                "clinic": "City Dental",
+                "doctor": "Dr. R. Singh",
+                "finding": "Crown placement required on molar 26",
+                "treatments": "None"
+              },
+              {
+                "version": "v2.1",
+                "date": "2026-02-18",
+                "clinic": "Dentex",
+                "doctor": "Dr. K. Verma",
+                "finding": "Routine cleaning; No issues found",
+                "status": "Completed"
+              }
+            ]
+          },
+          "cardiovascular_matrix": {
+            "active_version": "v3.0",
+            "history": [
+              {
+                "version": "v1.0",
+                "date": "2026-01-10",
+                "avg_hr": 73,
+                "max_hr": 181,
+                "hrv": 60,
+                "ecg_lead_ii": "Normal Sinus Rhythm",
+                "status": "Recovery_Confirmed",
+                "notes": "High-stress period"
+              },
+              {
+                "version": "v2.0",
+                "date": "2026-02-05",
+                "avg_hr": 71,
+                "max_hr": 159,
+                "hrv": 57,
+                "ecg_lead_ii": "Normal Sinus Rhythm with occasional ectopic beats",
+                "status": "Elevated",
+                "notes": "Baseline reading"
+              },
+              {
+                "version": "v3.0",
+                "date": "2026-02-28",
+                "avg_hr": 75,
+                "max_hr": 167,
+                "hrv": 47,
+                "ecg_lead_ii": "Normal Sinus Rhythm",
+                "status": "Recovery_Confirmed",
+                "notes": "High-stress period"
+              }
+            ]
+          },
+          "fitness_milestones_deep": [
+            {
+              "activity": "5K Run",
+              "performance": {
+                "time": "23:17",
+                "pace": "5:58",
+                "cadence": 165
+              },
+              "physiological": {
+                "avg_hr": 167,
+                "cal_burned": 281
+              },
+              "date": "2026-01-12"
+            },
+            {
+              "activity": "Bench Press",
+              "performance": {
+                "max_rep": "75kg",
+                "sets": 5,
+                "volume_total": "2841kg"
+              },
+              "form_ai_score": 0.74,
+              "date": "2026-02-17"
+            },
+            {
+              "activity": "Deadlift",
+              "performance": {
+                "max_rep": "80kg",
+                "one_rep_max_est": "100kg"
+              },
+              "biomechanics": {
+                "hip_hinge_score": 0.89,
+                "spine_alignment": "Neutral"
+              },
+              "date": "2026-01-25"
+            }
+          ],
+          "medical_interventions": {
+            "surgeries": [],
+            "vaccinations": [
+              {
+                "type": "Covid-19",
+                "doses": 3,
+                "last_date": "2022-07-01"
+              },
+              {
+                "type": "Hepatitis B",
+                "status": "Completed"
+              },
+              {
+                "type": "Influenza",
+                "frequency": "Annual",
+                "last_dose": "2025-10-03"
+              }
+            ],
+            "scheduled_appointments": [
+              {
+                "date": "2026-05-11",
+                "specialty": "Neurology",
+                "doctor": "Dr. A. Mehta",
+                "reason": "Follow-up",
+                "location": "Aster CMI",
+                "status": "Confirmed"
+              },
+              {
+                "date": "2026-04-24",
+                "specialty": "Endocrinology",
+                "doctor": "Dr. K. Verma",
+                "reason": "Routine Checkup",
+                "location": "Fortis",
+                "status": "Confirmed"
+              }
+            ]
+          }
+        }
+      }
+    },
+    {
+      "long_term_memory_supabase": {
+        "user_id": "NL-9994",
+        "metadata": {
+          "name": "Pooja Kumar",
+          "age": 40,
+          "gender": "female",
+          "dob": "1986-07-19",
+          "location": "Koregaon Park, Pune",
+          "geo_coordinates": "18.5362\u00b0 N, 73.8944\u00b0 E",
+          "blood_group": "A-ve",
+          "emergency_contact": {
+            "name": "Deepa Kumar",
+            "relation": "Partner",
+            "phone": "+91-98XXX-XXXXX",
+            "verified": true
+          },
+          "membership_tier": "Pro",
+          "loyalty_points": 19516,
+          "digital_twin_id": "DT-KU-9994-B"
+        },
+        "master_profile": {
+          "primary_goal": "Endurance Optimization",
+          "secondary_goals": [
+            "Fat Loss",
+            "Sleep Quality",
+            "Hypertrophy",
+            "Hormonal Balance"
+          ],
+          "biological_vitals_baseline": {
+            "structural": {
+              "height_cm": 166.1,
+              "base_weight_kg": 61.2,
+              "body_fat_pct": 24.5,
+              "visceral_fat_rating": 9,
+              "skeletal_muscle_mass_kg": 31.5,
+              "bone_density_zscore": 1.7,
+              "bmi": 22.2
+            },
+            "metabolic": {
+              "basal_metabolic_rate_kcal": 1442,
+              "fasting_glucose_mgdl": 92,
+              "hba1c_pct": 6.1,
+              "insulin_sensitivity_index": 0.85,
+              "lipid_panel": {
+                "hdl": 50,
+                "ldl": 106,
+                "triglycerides": 152,
+                "total_cholesterol": 200
+              }
+            },
+            "respiratory_cardiac": {
+              "vo2_max": 44.9,
+              "resting_heart_rate_bpm": 60,
+              "lung_capacity_liters": 5.2,
+              "resting_bp": "122/79 mmHg",
+              "spo2_baseline_pct": 96,
+              "respiratory_rate_resting": 15
+            },
+            "biomarkers": {
+              "vitamin_d3_level": 23,
+              "b12_level": 627,
+              "hemoglobin_gdl": 14.9,
+              "iron_ferritin_ngml": 46,
+              "cortisol_morning_mcgdl": 9.5,
+              "testosterone_total_ngdl": 69,
+              "crp_level_mg_l": 1.6
+            },
+            "physical_performance": {
+              "grip_strength_kg": 49,
+              "vertical_jump_cm": 50,
+              "max_pushups_1min": 23
+            }
+          },
+          "allergies": [
+            {
+              "substance": "Soy",
+              "severity": "Moderate",
+              "symptoms": [
+                "Rhinitis",
+                "Rash"
+              ]
+            },
+            {
+              "substance": "Dust Mites",
+              "severity": "Moderate",
+              "symptoms": [
+                "Rhinitis"
+              ]
+            },
+            {
+              "substance": "Gluten",
+              "severity": "Mild",
+              "symptoms": [
+                "Bloating",
+                "Fatigue"
+              ]
+            }
+          ],
+          "preferences": {
+            "diet": {
+              "type": "Mediterranean",
+              "macronutrient_ratio": "40:30:30",
+              "intermittent_fasting": "14/10",
+              "prohibited_items": [
+                "Processed Sugar",
+                "Refined Carbs",
+                "Red Meat"
+              ]
+            },
+            "workout": {
+              "time": "06:00 PM",
+              "environment": "Gym",
+              "rest_day": "Wednesday",
+              "recovery_tools": [
+                "Massage Gun",
+                "Sauna",
+                "Yoga Mat"
+              ]
+            },
+            "ai_interaction": {
+              "tone": "Clinical/Precise",
+              "verbosity": "High",
+              "proactive_alerts": true
+            },
+            "privacy": {
+              "encryption_level": "AES-256",
+              "zero_knowledge_sync": true,
+              "blockchain_hash_verification": false
+            }
+          }
+        },
+        "historical_records": {
+          "dental_vault": {
+            "active_version": "v2.1",
+            "history": [
+              {
+                "version": "v1.0",
+                "date": "2024-03-15",
+                "clinic": "SmilePro",
+                "doctor": "Dr. P. Nair",
+                "finding": "Wisdom tooth (Lower Left 38) Mesioangular impaction; Grade 2",
+                "treatments": "None"
+              },
+              {
+                "version": "v2.1",
+                "date": "2025-11-05",
+                "clinic": "Apex Dental",
+                "doctor": "Dr. S. Ray",
+                "finding": "Wisdom tooth (Lower Left 38) Mesioangular impaction; Grade 2",
+                "status": "Pending"
+              }
+            ]
+          },
+          "cardiovascular_matrix": {
+            "active_version": "v3.0",
+            "history": [
+              {
+                "version": "v1.0",
+                "date": "2026-01-10",
+                "avg_hr": 70,
+                "max_hr": 162,
+                "hrv": 57,
+                "ecg_lead_ii": "Optimal Recovery Rhythm",
+                "status": "Stress_Detected",
+                "notes": "Post-workout recovery"
+              },
+              {
+                "version": "v2.0",
+                "date": "2026-02-05",
+                "avg_hr": 80,
+                "max_hr": 168,
+                "hrv": 70,
+                "ecg_lead_ii": "Normal Sinus Rhythm with occasional ectopic beats",
+                "status": "Elevated",
+                "notes": "Baseline reading"
+              },
+              {
+                "version": "v3.0",
+                "date": "2026-02-28",
+                "avg_hr": 71,
+                "max_hr": 179,
+                "hrv": 60,
+                "ecg_lead_ii": "Sinus Tachycardia noted during peak interval",
+                "status": "Stress_Detected",
+                "notes": "Post-workout recovery"
+              }
+            ]
+          },
+          "fitness_milestones_deep": [
+            {
+              "activity": "5K Run",
+              "performance": {
+                "time": "33:29",
+                "pace": "7:48",
+                "cadence": 173
+              },
+              "physiological": {
+                "avg_hr": 173,
+                "cal_burned": 454
+              },
+              "date": "2026-03-01"
+            },
+            {
+              "activity": "Bench Press",
+              "performance": {
+                "max_rep": "90kg",
+                "sets": 5,
+                "volume_total": "2494kg"
+              },
+              "form_ai_score": 0.76,
+              "date": "2026-01-05"
+            },
+            {
+              "activity": "Deadlift",
+              "performance": {
+                "max_rep": "150kg",
+                "one_rep_max_est": "155kg"
+              },
+              "biomechanics": {
+                "hip_hinge_score": 0.86,
+                "spine_alignment": "Slight Flexion"
+              },
+              "date": "2026-02-07"
+            }
+          ],
+          "medical_interventions": {
+            "surgeries": [],
+            "vaccinations": [
+              {
+                "type": "Covid-19",
+                "doses": 3,
+                "last_date": "2022-09-22"
+              },
+              {
+                "type": "Hepatitis B",
+                "status": "Completed"
+              },
+              {
+                "type": "Influenza",
+                "frequency": "Annual",
+                "last_dose": "2025-10-10"
+              }
+            ],
+            "scheduled_appointments": [
+              {
+                "date": "2026-04-28",
+                "specialty": "Endocrinology",
+                "doctor": "Dr. R. Singh",
+                "reason": "Lab Results Review",
+                "location": "AIIMS",
+                "status": "Scheduled"
+              }
+            ]
+          }
+        }
+      }
+    },
+    {
+      "long_term_memory_supabase": {
+        "user_id": "NL-9995",
+        "metadata": {
+          "name": "Divya Patel",
+          "age": 45,
+          "gender": "female",
+          "dob": "1981-11-20",
+          "location": "Hauz Khas, Delhi",
+          "geo_coordinates": "28.5494\u00b0 N, 77.2001\u00b0 E",
+          "blood_group": "A-ve",
+          "emergency_contact": {
+            "name": "Sunita Patel",
+            "relation": "Spouse",
+            "phone": "+91-98XXX-XXXXX",
+            "verified": true
+          },
+          "membership_tier": "Premium",
+          "loyalty_points": 9438,
+          "digital_twin_id": "DT-PA-9995-B"
+        },
+        "master_profile": {
+          "primary_goal": "Endurance Optimization",
+          "secondary_goals": [
+            "Injury Prevention",
+            "Fat Loss",
+            "Hypertrophy",
+            "Mental Wellness"
+          ],
+          "biological_vitals_baseline": {
+            "structural": {
+              "height_cm": 159.1,
+              "base_weight_kg": 57.8,
+              "body_fat_pct": 17.8,
+              "visceral_fat_rating": 8,
+              "skeletal_muscle_mass_kg": 29.5,
+              "bone_density_zscore": 0.7,
+              "bmi": 22.8
+            },
+            "metabolic": {
+              "basal_metabolic_rate_kcal": 1847,
+              "fasting_glucose_mgdl": 80,
+              "hba1c_pct": 6.1,
+              "insulin_sensitivity_index": 0.73,
+              "lipid_panel": {
+                "hdl": 66,
+                "ldl": 109,
+                "triglycerides": 194,
+                "total_cholesterol": 143
+              }
+            },
+            "respiratory_cardiac": {
+              "vo2_max": 50.7,
+              "resting_heart_rate_bpm": 72,
+              "lung_capacity_liters": 4.9,
+              "resting_bp": "129/80 mmHg",
+              "spo2_baseline_pct": 99,
+              "respiratory_rate_resting": 16
+            },
+            "biomarkers": {
+              "vitamin_d3_level": 26,
+              "b12_level": 789,
+              "hemoglobin_gdl": 12.7,
+              "iron_ferritin_ngml": 115,
+              "cortisol_morning_mcgdl": 13.3,
+              "testosterone_total_ngdl": 50,
+              "crp_level_mg_l": 2.8
+            },
+            "physical_performance": {
+              "grip_strength_kg": 43,
+              "vertical_jump_cm": 40,
+              "max_pushups_1min": 23
+            }
+          },
+          "allergies": [
+            {
+              "substance": "Soy",
+              "severity": "Moderate",
+              "symptoms": [
+                "Rhinitis",
+                "Rash"
+              ]
+            }
+          ],
+          "preferences": {
+            "diet": {
+              "type": "Paleo",
+              "macronutrient_ratio": "35:35:30",
+              "intermittent_fasting": "16/8",
+              "prohibited_items": [
+                "Eggs",
+                "Red Meat"
+              ]
+            },
+            "workout": {
+              "time": "07:30 PM",
+              "environment": "Home",
+              "rest_day": "Saturday",
+              "recovery_tools": [
+                "Foam Roller",
+                "Massage Gun"
+              ]
+            },
+            "ai_interaction": {
+              "tone": "Conversational",
+              "verbosity": "High",
+              "proactive_alerts": true
+            },
+            "privacy": {
+              "encryption_level": "AES-256",
+              "zero_knowledge_sync": true,
+              "blockchain_hash_verification": false
+            }
+          }
+        },
+        "historical_records": {
+          "dental_vault": {
+            "active_version": "v2.1",
+            "history": [
+              {
+                "version": "v1.0",
+                "date": "2024-05-31",
+                "clinic": "City Dental",
+                "doctor": "Dr. K. Verma",
+                "finding": "Early stage periodontitis detected; Deep cleaning advised",
+                "treatments": "None"
+              },
+              {
+                "version": "v2.1",
+                "date": "2026-01-28",
+                "clinic": "Apex Dental",
+                "doctor": "Dr. M. Iyer",
+                "finding": "Wisdom tooth (Lower Left 38) Mesioangular impaction; Grade 2",
+                "status": "Completed"
+              }
+            ]
+          },
+          "cardiovascular_matrix": {
+            "active_version": "v3.0",
+            "history": [
+              {
+                "version": "v1.0",
+                "date": "2026-01-10",
+                "avg_hr": 80,
+                "max_hr": 186,
+                "hrv": 43,
+                "ecg_lead_ii": "Mild Bradycardia",
+                "status": "Elevated",
+                "notes": "Post-travel fatigue"
+              },
+              {
+                "version": "v2.0",
+                "date": "2026-02-05",
+                "avg_hr": 71,
+                "max_hr": 165,
+                "hrv": 39,
+                "ecg_lead_ii": "Sinus Tachycardia noted during peak interval",
+                "status": "Stress_Detected",
+                "notes": "Post-travel fatigue"
+              },
+              {
+                "version": "v3.0",
+                "date": "2026-02-28",
+                "avg_hr": 66,
+                "max_hr": 158,
+                "hrv": 69,
+                "ecg_lead_ii": "Sinus Tachycardia noted during peak interval",
+                "status": "Stress_Detected",
+                "notes": "Post-workout recovery"
+              }
+            ]
+          },
+          "fitness_milestones_deep": [
+            {
+              "activity": "5K Run",
+              "performance": {
+                "time": "23:53",
+                "pace": "7:51",
+                "cadence": 183
+              },
+              "physiological": {
+                "avg_hr": 155,
+                "cal_burned": 464
+              },
+              "date": "2026-01-29"
+            },
+            {
+              "activity": "Bench Press",
+              "performance": {
+                "max_rep": "60kg",
+                "sets": 4,
+                "volume_total": "2692kg"
+              },
+              "form_ai_score": 0.89,
+              "date": "2026-01-16"
+            },
+            {
+              "activity": "Deadlift",
+              "performance": {
+                "max_rep": "150kg",
+                "one_rep_max_est": "130kg"
+              },
+              "biomechanics": {
+                "hip_hinge_score": 0.89,
+                "spine_alignment": "Slight Flexion"
+              },
+              "date": "2026-01-15"
+            }
+          ],
+          "medical_interventions": {
+            "surgeries": [
+              {
+                "type": "Tonsillectomy",
+                "year": 2015,
+                "hospital": "Manipal"
+              }
+            ],
+            "vaccinations": [
+              {
+                "type": "Covid-19",
+                "doses": 2,
+                "last_date": "2022-01-09"
+              },
+              {
+                "type": "Hepatitis B",
+                "status": "Completed"
+              },
+              {
+                "type": "Influenza",
+                "frequency": "Annual",
+                "last_dose": "2025-09-27"
+              }
+            ],
+            "scheduled_appointments": [
+              {
+                "date": "2026-04-13",
+                "specialty": "Dentist",
+                "doctor": "Dr. B. Gupta",
+                "reason": "Routine Checkup",
+                "location": "Columbia Asia",
+                "status": "Confirmed"
+              },
+              {
+                "date": "2026-05-26",
+                "specialty": "General Physician",
+                "doctor": "Dr. B. Gupta",
+                "reason": "Follow-up",
+                "location": "Max Healthcare",
+                "status": "Confirmed"
+              },
+              {
+                "date": "2026-05-20",
+                "specialty": "Sports Medicine",
+                "doctor": "Dr. A. Mehta",
+                "reason": "Routine Checkup",
+                "location": "Fortis",
+                "status": "Pending_Confirmation"
+              }
+            ]
+          }
+        }
+      }
+    },
+    {
+      "long_term_memory_supabase": {
+        "user_id": "NL-9996",
+        "metadata": {
+          "name": "Rahul Patel",
+          "age": 39,
+          "gender": "male",
+          "dob": "1987-12-20",
+          "location": "Sector 44, Gurugram",
+          "geo_coordinates": "28.4595\u00b0 N, 77.0266\u00b0 E",
+          "blood_group": "AB+ve",
+          "emergency_contact": {
+            "name": "Deepa Patel",
+            "relation": "Partner",
+            "phone": "+91-98XXX-XXXXX",
+            "verified": true
+          },
+          "membership_tier": "Standard",
+          "loyalty_points": 1699,
+          "digital_twin_id": "DT-PA-9996-B"
+        },
+        "master_profile": {
+          "primary_goal": "Endurance Optimization",
+          "secondary_goals": [
+            "Metabolic Flexibility",
+            "Lowering Resting Heart Rate",
+            "Fat Loss",
+            "Posture Correction"
+          ],
+          "biological_vitals_baseline": {
+            "structural": {
+              "height_cm": 172.6,
+              "base_weight_kg": 76.0,
+              "body_fat_pct": 13.1,
+              "visceral_fat_rating": 4,
+              "skeletal_muscle_mass_kg": 34.1,
+              "bone_density_zscore": 1.9,
+              "bmi": 25.5
+            },
+            "metabolic": {
+              "basal_metabolic_rate_kcal": 1448,
+              "fasting_glucose_mgdl": 105,
+              "hba1c_pct": 5.7,
+              "insulin_sensitivity_index": 0.75,
+              "lipid_panel": {
+                "hdl": 61,
+                "ldl": 120,
+                "triglycerides": 188,
+                "total_cholesterol": 191
+              }
+            },
+            "respiratory_cardiac": {
+              "vo2_max": 52.0,
+              "resting_heart_rate_bpm": 53,
+              "lung_capacity_liters": 5.8,
+              "resting_bp": "133/87 mmHg",
+              "spo2_baseline_pct": 99,
+              "respiratory_rate_resting": 14
+            },
+            "biomarkers": {
+              "vitamin_d3_level": 47,
+              "b12_level": 244,
+              "hemoglobin_gdl": 15.1,
+              "iron_ferritin_ngml": 67,
+              "cortisol_morning_mcgdl": 19.7,
+              "testosterone_total_ngdl": 393,
+              "crp_level_mg_l": 1.8
+            },
+            "physical_performance": {
+              "grip_strength_kg": 59,
+              "vertical_jump_cm": 50,
+              "max_pushups_1min": 49
+            }
+          },
+          "allergies": [],
+          "preferences": {
+            "diet": {
+              "type": "Paleo",
+              "macronutrient_ratio": "45:25:30",
+              "intermittent_fasting": "None",
+              "prohibited_items": []
+            },
+            "workout": {
+              "time": "07:30 PM",
+              "environment": "CrossFit Box",
+              "rest_day": "Sunday",
+              "recovery_tools": [
+                "Compression Boots",
+                "Cold Plunge",
+                "Ice Bath",
+                "Massage Gun"
+              ]
+            },
+            "ai_interaction": {
+              "tone": "Clinical/Precise",
+              "verbosity": "Low",
+              "proactive_alerts": true
+            },
+            "privacy": {
+              "encryption_level": "AES-256",
+              "zero_knowledge_sync": true,
+              "blockchain_hash_verification": false
+            }
+          }
+        },
+        "historical_records": {
+          "dental_vault": {
+            "active_version": "v2.1",
+            "history": [
+              {
+                "version": "v1.0",
+                "date": "2024-10-05",
+                "clinic": "City Dental",
+                "doctor": "Dr. M. Iyer",
+                "finding": "Tooth sensitivity reported; Fluoride treatment applied",
+                "treatments": "None"
+              },
+              {
+                "version": "v2.1",
+                "date": "2025-01-23",
+                "clinic": "Dentex",
+                "doctor": "Dr. T. Rao",
+                "finding": "Routine cleaning; No issues found",
+                "status": "Pending"
+              }
+            ]
+          },
+          "cardiovascular_matrix": {
+            "active_version": "v3.0",
+            "history": [
+              {
+                "version": "v1.0",
+                "date": "2026-01-10",
+                "avg_hr": 78,
+                "max_hr": 170,
+                "hrv": 70,
+                "ecg_lead_ii": "Sinus Tachycardia noted during peak interval",
+                "status": "Recovery_Confirmed",
+                "notes": "Optimal week"
+              },
+              {
+                "version": "v2.0",
+                "date": "2026-02-05",
+                "avg_hr": 79,
+                "max_hr": 175,
+                "hrv": 38,
+                "ecg_lead_ii": "Sinus Tachycardia noted during peak interval",
+                "status": "Elevated",
+                "notes": "Optimal week"
+              },
+              {
+                "version": "v3.0",
+                "date": "2026-02-28",
+                "avg_hr": 62,
+                "max_hr": 163,
+                "hrv": 49,
+                "ecg_lead_ii": "Optimal Recovery Rhythm",
+                "status": "Optimal",
+                "notes": "High-stress period"
+              }
+            ]
+          },
+          "fitness_milestones_deep": [
+            {
+              "activity": "5K Run",
+              "performance": {
+                "time": "18:22",
+                "pace": "3:22",
+                "cadence": 162
+              },
+              "physiological": {
+                "avg_hr": 151,
+                "cal_burned": 477
+              },
+              "date": "2026-02-07"
+            },
+            {
+              "activity": "Bench Press",
+              "performance": {
+                "max_rep": "90kg",
+                "sets": 3,
+                "volume_total": "1381kg"
+              },
+              "form_ai_score": 0.81,
+              "date": "2026-01-22"
+            },
+            {
+              "activity": "Deadlift",
+              "performance": {
+                "max_rep": "100kg",
+                "one_rep_max_est": "155kg"
+              },
+              "biomechanics": {
+                "hip_hinge_score": 0.95,
+                "spine_alignment": "Slight Flexion"
+              },
+              "date": "2026-02-10"
+            }
+          ],
+          "medical_interventions": {
+            "surgeries": [
+              {
+                "type": "ACL Repair",
+                "year": 2020,
+                "hospital": "Fortis"
+              }
+            ],
+            "vaccinations": [
+              {
+                "type": "Covid-19",
+                "doses": 3,
+                "last_date": "2023-03-23"
+              },
+              {
+                "type": "Hepatitis B",
+                "status": "Completed"
+              },
+              {
+                "type": "Influenza",
+                "frequency": "Annual",
+                "last_dose": "2025-10-12"
+              }
+            ],
+            "scheduled_appointments": [
+              {
+                "date": "2026-03-31",
+                "specialty": "Endocrinology",
+                "doctor": "Dr. B. Gupta",
+                "reason": "Quarterly Performance Review",
+                "location": "Aster CMI",
+                "status": "Scheduled"
+              }
+            ]
+          }
+        }
+      }
+    },
+    {
+      "long_term_memory_supabase": {
+        "user_id": "NL-9997",
+        "metadata": {
+          "name": "Aisha Joshi",
+          "age": 23,
+          "gender": "female",
+          "dob": "2003-12-28",
+          "location": "Salt Lake, Kolkata",
+          "geo_coordinates": "22.5726\u00b0 N, 88.4319\u00b0 E",
+          "blood_group": "B+ve",
+          "emergency_contact": {
+            "name": "Anita Joshi",
+            "relation": "Sibling",
+            "phone": "+91-98XXX-XXXXX",
+            "verified": true
+          },
+          "membership_tier": "Elite",
+          "loyalty_points": 7847,
+          "digital_twin_id": "DT-JO-9997-B"
+        },
+        "master_profile": {
+          "primary_goal": "Weight Loss",
+          "secondary_goals": [
+            "Mental Wellness",
+            "Hormonal Balance",
+            "Sleep Quality",
+            "Posture Correction"
+          ],
+          "biological_vitals_baseline": {
+            "structural": {
+              "height_cm": 159.4,
+              "base_weight_kg": 82.1,
+              "body_fat_pct": 25.5,
+              "visceral_fat_rating": 2,
+              "skeletal_muscle_mass_kg": 42.6,
+              "bone_density_zscore": 1.8,
+              "bmi": 32.3
+            },
+            "metabolic": {
+              "basal_metabolic_rate_kcal": 1642,
+              "fasting_glucose_mgdl": 103,
+              "hba1c_pct": 5.5,
+              "insulin_sensitivity_index": 0.78,
+              "lipid_panel": {
+                "hdl": 61,
+                "ldl": 124,
+                "triglycerides": 177,
+                "total_cholesterol": 210
+              }
+            },
+            "respiratory_cardiac": {
+              "vo2_max": 37.2,
+              "resting_heart_rate_bpm": 70,
+              "lung_capacity_liters": 4.2,
+              "resting_bp": "120/79 mmHg",
+              "spo2_baseline_pct": 96,
+              "respiratory_rate_resting": 12
+            },
+            "biomarkers": {
+              "vitamin_d3_level": 50,
+              "b12_level": 343,
+              "hemoglobin_gdl": 13.3,
+              "iron_ferritin_ngml": 99,
+              "cortisol_morning_mcgdl": 17.5,
+              "testosterone_total_ngdl": 53,
+              "crp_level_mg_l": 1.6
+            },
+            "physical_performance": {
+              "grip_strength_kg": 53,
+              "vertical_jump_cm": 50,
+              "max_pushups_1min": 48
+            }
+          },
+          "allergies": [
+            {
+              "substance": "Dust Mites",
+              "severity": "Moderate",
+              "symptoms": [
+                "Rhinitis"
+              ]
+            }
+          ],
+          "preferences": {
+            "diet": {
+              "type": "Intermittent Fasting Only",
+              "macronutrient_ratio": "30:40:30",
+              "intermittent_fasting": "5:2",
+              "prohibited_items": []
+            },
+            "workout": {
+              "time": "06:00 AM",
+              "environment": "Home",
+              "rest_day": "Sunday",
+              "recovery_tools": [
+                "Sauna",
+                "Yoga Mat",
+                "Compression Boots",
+                "Massage Gun"
+              ]
+            },
+            "ai_interaction": {
+              "tone": "Friendly/Motivational",
+              "verbosity": "High",
+              "proactive_alerts": true
+            },
+            "privacy": {
+              "encryption_level": "AES-256",
+              "zero_knowledge_sync": true,
+              "blockchain_hash_verification": true
+            }
+          }
+        },
+        "historical_records": {
+          "dental_vault": {
+            "active_version": "v2.1",
+            "history": [
+              {
+                "version": "v1.0",
+                "date": "2024-07-22",
+                "clinic": "SmilePro",
+                "doctor": "Dr. R. Singh",
+                "finding": "Crown placement required on molar 26",
+                "treatments": "None"
+              },
+              {
+                "version": "v2.1",
+                "date": "2025-02-28",
+                "clinic": "City Dental",
+                "doctor": "Dr. A. Mehta",
+                "finding": "Tooth sensitivity reported; Fluoride treatment applied",
+                "status": "Pending"
+              }
+            ]
+          },
+          "cardiovascular_matrix": {
+            "active_version": "v3.0",
+            "history": [
+              {
+                "version": "v1.0",
+                "date": "2026-01-10",
+                "avg_hr": 80,
+                "max_hr": 176,
+                "hrv": 53,
+                "ecg_lead_ii": "Optimal Recovery Rhythm",
+                "status": "Baseline",
+                "notes": "High-stress period"
+              },
+              {
+                "version": "v2.0",
+                "date": "2026-02-05",
+                "avg_hr": 79,
+                "max_hr": 168,
+                "hrv": 40,
+                "ecg_lead_ii": "Mild Bradycardia",
+                "status": "Recovery_Confirmed",
+                "notes": "Post-travel fatigue"
+              },
+              {
+                "version": "v3.0",
+                "date": "2026-02-28",
+                "avg_hr": 62,
+                "max_hr": 165,
+                "hrv": 66,
+                "ecg_lead_ii": "Sinus Tachycardia noted during peak interval",
+                "status": "Elevated",
+                "notes": "Post-travel fatigue"
+              }
+            ]
+          },
+          "fitness_milestones_deep": [
+            {
+              "activity": "5K Run",
+              "performance": {
+                "time": "30:58",
+                "pace": "7:07",
+                "cadence": 163
+              },
+              "physiological": {
+                "avg_hr": 161,
+                "cal_burned": 460
+              },
+              "date": "2026-01-29"
+            },
+            {
+              "activity": "Bench Press",
+              "performance": {
+                "max_rep": "80kg",
+                "sets": 5,
+                "volume_total": "2369kg"
+              },
+              "form_ai_score": 0.89,
+              "date": "2026-02-01"
+            },
+            {
+              "activity": "Deadlift",
+              "performance": {
+                "max_rep": "110kg",
+                "one_rep_max_est": "100kg"
+              },
+              "biomechanics": {
+                "hip_hinge_score": 0.73,
+                "spine_alignment": "Neutral"
+              },
+              "date": "2026-01-29"
+            }
+          ],
+          "medical_interventions": {
+            "surgeries": [
+              {
+                "type": "Tonsillectomy",
+                "year": 2015,
+                "hospital": "Manipal"
+              }
+            ],
+            "vaccinations": [
+              {
+                "type": "Covid-19",
+                "doses": 2,
+                "last_date": "2022-09-05"
+              },
+              {
+                "type": "Hepatitis B",
+                "status": "Completed"
+              },
+              {
+                "type": "Influenza",
+                "frequency": "Annual",
+                "last_dose": "2025-10-06"
+              }
+            ],
+            "scheduled_appointments": [
+              {
+                "date": "2026-05-09",
+                "specialty": "Endocrinology",
+                "doctor": "Dr. T. Rao",
+                "reason": "Annual Physical",
+                "location": "Columbia Asia",
+                "status": "Confirmed"
+              }
+            ]
+          }
+        }
+      }
+    },
+    {
+      "long_term_memory_supabase": {
+        "user_id": "NL-9998",
+        "metadata": {
+          "name": "Amit Kumar",
+          "age": 32,
+          "gender": "male",
+          "dob": "1994-12-08",
+          "location": "Salt Lake, Kolkata",
+          "geo_coordinates": "22.5726\u00b0 N, 88.4319\u00b0 E",
+          "blood_group": "AB-ve",
+          "emergency_contact": {
+            "name": "Mohan Kumar",
+            "relation": "Sibling",
+            "phone": "+91-98XXX-XXXXX",
+            "verified": true
+          },
+          "membership_tier": "Pro",
+          "loyalty_points": 1259,
+          "digital_twin_id": "DT-KU-9998-B"
+        },
+        "master_profile": {
+          "primary_goal": "Cardiovascular Health",
+          "secondary_goals": [
+            "Metabolic Flexibility",
+            "Posture Correction",
+            "Injury Prevention",
+            "Sleep Quality"
+          ],
+          "biological_vitals_baseline": {
+            "structural": {
+              "height_cm": 174.0,
+              "base_weight_kg": 78.4,
+              "body_fat_pct": 13.5,
+              "visceral_fat_rating": 2,
+              "skeletal_muscle_mass_kg": 40.3,
+              "bone_density_zscore": 1.3,
+              "bmi": 25.9
+            },
+            "metabolic": {
+              "basal_metabolic_rate_kcal": 1646,
+              "fasting_glucose_mgdl": 84,
+              "hba1c_pct": 5.6,
+              "insulin_sensitivity_index": 0.67,
+              "lipid_panel": {
+                "hdl": 56,
+                "ldl": 128,
+                "triglycerides": 151,
+                "total_cholesterol": 200
+              }
+            },
+            "respiratory_cardiac": {
+              "vo2_max": 50.6,
+              "resting_heart_rate_bpm": 70,
+              "lung_capacity_liters": 4.6,
+              "resting_bp": "128/77 mmHg",
+              "spo2_baseline_pct": 96,
+              "respiratory_rate_resting": 18
+            },
+            "biomarkers": {
+              "vitamin_d3_level": 57,
+              "b12_level": 726,
+              "hemoglobin_gdl": 14.6,
+              "iron_ferritin_ngml": 47,
+              "cortisol_morning_mcgdl": 15.0,
+              "testosterone_total_ngdl": 375,
+              "crp_level_mg_l": 0.8
+            },
+            "physical_performance": {
+              "grip_strength_kg": 55,
+              "vertical_jump_cm": 32,
+              "max_pushups_1min": 34
+            }
+          },
+          "allergies": [
+            {
+              "substance": "Penicillin",
+              "severity": "High",
+              "alternative": "Clarithromycin"
+            }
+          ],
+          "preferences": {
+            "diet": {
+              "type": "Paleo",
+              "macronutrient_ratio": "30:40:30",
+              "intermittent_fasting": "None",
+              "prohibited_items": []
+            },
+            "workout": {
+              "time": "12:00 PM",
+              "environment": "Outdoor/Hybrid",
+              "rest_day": "Saturday",
+              "recovery_tools": [
+                "Compression Boots",
+                "Massage Gun",
+                "Foam Roller"
+              ]
+            },
+            "ai_interaction": {
+              "tone": "Conversational",
+              "verbosity": "High",
+              "proactive_alerts": false
+            },
+            "privacy": {
+              "encryption_level": "AES-256",
+              "zero_knowledge_sync": true,
+              "blockchain_hash_verification": false
+            }
+          }
+        },
+        "historical_records": {
+          "dental_vault": {
+            "active_version": "v2.1",
+            "history": [
+              {
+                "version": "v1.0",
+                "date": "2024-09-04",
+                "clinic": "Apex Dental",
+                "doctor": "Dr. M. Iyer",
+                "finding": "Routine cleaning; No issues found",
+                "treatments": "None"
+              },
+              {
+                "version": "v2.1",
+                "date": "2025-08-21",
+                "clinic": "City Dental",
+                "doctor": "Dr. K. Verma",
+                "finding": "Wisdom tooth (Lower Left 38) Mesioangular impaction; Grade 2",
+                "status": "Scheduled"
+              }
+            ]
+          },
+          "cardiovascular_matrix": {
+            "active_version": "v3.0",
+            "history": [
+              {
+                "version": "v1.0",
+                "date": "2026-01-10",
+                "avg_hr": 78,
+                "max_hr": 164,
+                "hrv": 59,
+                "ecg_lead_ii": "Normal Sinus Rhythm",
+                "status": "Optimal",
+                "notes": "Post-workout recovery"
+              },
+              {
+                "version": "v2.0",
+                "date": "2026-02-05",
+                "avg_hr": 68,
+                "max_hr": 173,
+                "hrv": 74,
+                "ecg_lead_ii": "Sinus Tachycardia noted during peak interval",
+                "status": "Elevated",
+                "notes": "Optimal week"
+              },
+              {
+                "version": "v3.0",
+                "date": "2026-02-28",
+                "avg_hr": 75,
+                "max_hr": 180,
+                "hrv": 39,
+                "ecg_lead_ii": "Normal Sinus Rhythm with occasional ectopic beats",
+                "status": "Recovery_Confirmed",
+                "notes": "Post-travel fatigue"
+              }
+            ]
+          },
+          "fitness_milestones_deep": [
+            {
+              "activity": "5K Run",
+              "performance": {
+                "time": "31:30",
+                "pace": "6:13",
+                "cadence": 165
+              },
+              "physiological": {
+                "avg_hr": 154,
+                "cal_burned": 360
+              },
+              "date": "2026-02-25"
+            },
+            {
+              "activity": "Bench Press",
+              "performance": {
+                "max_rep": "90kg",
+                "sets": 5,
+                "volume_total": "2614kg"
+              },
+              "form_ai_score": 0.96,
+              "date": "2026-01-09"
+            },
+            {
+              "activity": "Deadlift",
+              "performance": {
+                "max_rep": "130kg",
+                "one_rep_max_est": "100kg"
+              },
+              "biomechanics": {
+                "hip_hinge_score": 0.78,
+                "spine_alignment": "Slight Flexion"
+              },
+              "date": "2026-01-08"
+            }
+          ],
+          "medical_interventions": {
+            "surgeries": [],
+            "vaccinations": [
+              {
+                "type": "Covid-19",
+                "doses": 2,
+                "last_date": "2022-07-12"
+              },
+              {
+                "type": "Hepatitis B",
+                "status": "Completed"
+              },
+              {
+                "type": "Influenza",
+                "frequency": "Annual",
+                "last_dose": "2025-10-18"
+              }
+            ],
+            "scheduled_appointments": [
+              {
+                "date": "2026-05-10",
+                "specialty": "Dermatology",
+                "doctor": "Dr. A. Mehta",
+                "reason": "Quarterly Performance Review",
+                "location": "Narayana Health",
+                "status": "Pending_Confirmation"
+              },
+              {
+                "date": "2026-05-02",
+                "specialty": "Sports Medicine",
+                "doctor": "Dr. P. Nair",
+                "reason": "Routine Checkup",
+                "location": "Columbia Asia",
+                "status": "Confirmed"
+              }
+            ]
+          }
+        }
+      }
+    },
+    {
+      "long_term_memory_supabase": {
+        "user_id": "NL-9999",
+        "metadata": {
+          "name": "Neha Joshi",
+          "age": 46,
+          "gender": "female",
+          "dob": "1980-03-07",
+          "location": "Viman Nagar, Pune",
+          "geo_coordinates": "18.5679\u00b0 N, 73.9143\u00b0 E",
+          "blood_group": "AB-ve",
+          "emergency_contact": {
+            "name": "Sunita Joshi",
+            "relation": "Sibling",
+            "phone": "+91-98XXX-XXXXX",
+            "verified": true
+          },
+          "membership_tier": "Standard",
+          "loyalty_points": 4493,
+          "digital_twin_id": "DT-JO-9999-B"
+        },
+        "master_profile": {
+          "primary_goal": "Flexibility & Mobility",
+          "secondary_goals": [
+            "Sleep Quality",
+            "Metabolic Flexibility",
+            "Injury Prevention",
+            "Posture Correction"
+          ],
+          "biological_vitals_baseline": {
+            "structural": {
+              "height_cm": 160.2,
+              "base_weight_kg": 60.0,
+              "body_fat_pct": 26.3,
+              "visceral_fat_rating": 9,
+              "skeletal_muscle_mass_kg": 27.5,
+              "bone_density_zscore": 2.1,
+              "bmi": 23.4
+            },
+            "metabolic": {
+              "basal_metabolic_rate_kcal": 1753,
+              "fasting_glucose_mgdl": 102,
+              "hba1c_pct": 5.9,
+              "insulin_sensitivity_index": 0.75,
+              "lipid_panel": {
+                "hdl": 56,
+                "ldl": 75,
+                "triglycerides": 119,
+                "total_cholesterol": 196
+              }
+            },
+            "respiratory_cardiac": {
+              "vo2_max": 42.1,
+              "resting_heart_rate_bpm": 65,
+              "lung_capacity_liters": 5.6,
+              "resting_bp": "124/82 mmHg",
+              "spo2_baseline_pct": 99,
+              "respiratory_rate_resting": 13
+            },
+            "biomarkers": {
+              "vitamin_d3_level": 27,
+              "b12_level": 800,
+              "hemoglobin_gdl": 13.2,
+              "iron_ferritin_ngml": 71,
+              "cortisol_morning_mcgdl": 12.5,
+              "testosterone_total_ngdl": 54,
+              "crp_level_mg_l": 1.5
+            },
+            "physical_performance": {
+              "grip_strength_kg": 62,
+              "vertical_jump_cm": 36,
+              "max_pushups_1min": 53
+            }
+          },
+          "allergies": [
+            {
+              "substance": "Tree Nuts",
+              "severity": "Anaphylactic",
+              "last_reaction": "2020"
+            },
+            {
+              "substance": "Sulfa Drugs",
+              "severity": "Moderate",
+              "alternative": "Macrolides"
+            }
+          ],
+          "preferences": {
+            "diet": {
+              "type": "Omnivore High Protein",
+              "macronutrient_ratio": "35:35:30",
+              "intermittent_fasting": "16/8",
+              "prohibited_items": [
+                "Gelatin"
+              ]
+            },
+            "workout": {
+              "time": "05:30 AM",
+              "environment": "Mixed",
+              "rest_day": "Saturday",
+              "recovery_tools": [
+                "Foam Roller",
+                "Ice Bath"
+              ]
+            },
+            "ai_interaction": {
+              "tone": "Conversational",
+              "verbosity": "Medium",
+              "proactive_alerts": false
+            },
+            "privacy": {
+              "encryption_level": "AES-256",
+              "zero_knowledge_sync": true,
+              "blockchain_hash_verification": true
+            }
+          }
+        },
+        "historical_records": {
+          "dental_vault": {
+            "active_version": "v2.1",
+            "history": [
+              {
+                "version": "v1.0",
+                "date": "2024-05-15",
+                "clinic": "Apex Dental",
+                "doctor": "Dr. K. Verma",
+                "finding": "Tooth sensitivity reported; Fluoride treatment applied",
+                "treatments": "None"
+              },
+              {
+                "version": "v2.1",
+                "date": "2025-03-29",
+                "clinic": "Dentex",
+                "doctor": "Dr. A. Mehta",
+                "finding": "Crown placement required on molar 26",
+                "status": "Completed"
+              }
+            ]
+          },
+          "cardiovascular_matrix": {
+            "active_version": "v3.0",
+            "history": [
+              {
+                "version": "v1.0",
+                "date": "2026-01-10",
+                "avg_hr": 76,
+                "max_hr": 178,
+                "hrv": 70,
+                "ecg_lead_ii": "Mild Bradycardia",
+                "status": "Elevated",
+                "notes": "Post-travel fatigue"
+              },
+              {
+                "version": "v2.0",
+                "date": "2026-02-05",
+                "avg_hr": 60,
+                "max_hr": 156,
+                "hrv": 68,
+                "ecg_lead_ii": "Optimal Recovery Rhythm",
+                "status": "Optimal",
+                "notes": "Optimal week"
+              },
+              {
+                "version": "v3.0",
+                "date": "2026-02-28",
+                "avg_hr": 69,
+                "max_hr": 179,
+                "hrv": 75,
+                "ecg_lead_ii": "Normal Sinus Rhythm",
+                "status": "Elevated",
+                "notes": "Optimal week"
+              }
+            ]
+          },
+          "fitness_milestones_deep": [
+            {
+              "activity": "5K Run",
+              "performance": {
+                "time": "21:12",
+                "pace": "3:28",
+                "cadence": 165
+              },
+              "physiological": {
+                "avg_hr": 171,
+                "cal_burned": 318
+              },
+              "date": "2026-01-27"
+            },
+            {
+              "activity": "Bench Press",
+              "performance": {
+                "max_rep": "80kg",
+                "sets": 4,
+                "volume_total": "3255kg"
+              },
+              "form_ai_score": 0.91,
+              "date": "2026-02-28"
+            },
+            {
+              "activity": "Deadlift",
+              "performance": {
+                "max_rep": "150kg",
+                "one_rep_max_est": "90kg"
+              },
+              "biomechanics": {
+                "hip_hinge_score": 0.88,
+                "spine_alignment": "Optimal"
+              },
+              "date": "2026-01-14"
+            }
+          ],
+          "medical_interventions": {
+            "surgeries": [],
+            "vaccinations": [
+              {
+                "type": "Covid-19",
+                "doses": 2,
+                "last_date": "2022-07-21"
+              },
+              {
+                "type": "Hepatitis B",
+                "status": "Completed"
+              },
+              {
+                "type": "Influenza",
+                "frequency": "Annual",
+                "last_dose": "2025-10-16"
+              }
+            ],
+            "scheduled_appointments": [
+              {
+                "date": "2026-04-24",
+                "specialty": "General Physician",
+                "doctor": "Dr. M. Iyer",
+                "reason": "Follow-up",
+                "location": "Fortis",
+                "status": "Pending_Confirmation"
+              },
+              {
+                "date": "2026-05-21",
+                "specialty": "Neurology",
+                "doctor": "Dr. T. Rao",
+                "reason": "Annual Physical",
+                "location": "Aster CMI",
+                "status": "Confirmed"
+              },
+              {
+                "date": "2026-05-14",
+                "specialty": "Dermatology",
+                "doctor": "Dr. P. Nair",
+                "reason": "Follow-up",
+                "location": "Aster CMI",
+                "status": "Scheduled"
+              }
+            ]
+          }
+        }
+      }
+    },
+    {
+      "long_term_memory_supabase": {
+        "user_id": "NL-10000",
+        "metadata": {
+          "name": "Aryan Patel",
+          "age": 46,
+          "gender": "male",
+          "dob": "1980-05-11",
+          "location": "Banjara Hills, Hyderabad",
+          "geo_coordinates": "17.4156\u00b0 N, 78.4347\u00b0 E",
+          "blood_group": "O+ve",
+          "emergency_contact": {
+            "name": "Sunita Patel",
+            "relation": "Parent",
+            "phone": "+91-98XXX-XXXXX",
+            "verified": true
+          },
+          "membership_tier": "Premium",
+          "loyalty_points": 4876,
+          "digital_twin_id": "DT-PA-10000-B"
+        },
+        "master_profile": {
+          "primary_goal": "Athletic Performance",
+          "secondary_goals": [
+            "Mental Wellness",
+            "Sleep Quality",
+            "Hypertrophy",
+            "Fat Loss"
+          ],
+          "biological_vitals_baseline": {
+            "structural": {
+              "height_cm": 173.0,
+              "base_weight_kg": 71.6,
+              "body_fat_pct": 13.6,
+              "visceral_fat_rating": 8,
+              "skeletal_muscle_mass_kg": 31.2,
+              "bone_density_zscore": 1.7,
+              "bmi": 23.9
+            },
+            "metabolic": {
+              "basal_metabolic_rate_kcal": 2020,
+              "fasting_glucose_mgdl": 89,
+              "hba1c_pct": 5.4,
+              "insulin_sensitivity_index": 0.84,
+              "lipid_panel": {
+                "hdl": 68,
+                "ldl": 133,
+                "triglycerides": 177,
+                "total_cholesterol": 167
+              }
+            },
+            "respiratory_cardiac": {
+              "vo2_max": 43.6,
+              "resting_heart_rate_bpm": 73,
+              "lung_capacity_liters": 5.9,
+              "resting_bp": "113/81 mmHg",
+              "spo2_baseline_pct": 96,
+              "respiratory_rate_resting": 16
+            },
+            "biomarkers": {
+              "vitamin_d3_level": 29,
+              "b12_level": 217,
+              "hemoglobin_gdl": 12.5,
+              "iron_ferritin_ngml": 134,
+              "cortisol_morning_mcgdl": 19.0,
+              "testosterone_total_ngdl": 686,
+              "crp_level_mg_l": 0.8
+            },
+            "physical_performance": {
+              "grip_strength_kg": 61,
+              "vertical_jump_cm": 50,
+              "max_pushups_1min": 41
+            }
+          },
+          "allergies": [
+            {
+              "substance": "Peanuts",
+              "severity": "Anaphylactic",
+              "last_reaction": "2015"
+            },
+            {
+              "substance": "Tree Nuts",
+              "severity": "Anaphylactic",
+              "last_reaction": "2020"
+            }
+          ],
+          "preferences": {
+            "diet": {
+              "type": "Keto",
+              "macronutrient_ratio": "45:25:30",
+              "intermittent_fasting": "16/8",
+              "prohibited_items": []
+            },
+            "workout": {
+              "time": "06:00 PM",
+              "environment": "Swimming Pool",
+              "rest_day": "Saturday",
+              "recovery_tools": [
+                "Cold Plunge",
+                "Massage Gun"
+              ]
+            },
+            "ai_interaction": {
+              "tone": "Empathetic",
+              "verbosity": "Medium",
+              "proactive_alerts": true
+            },
+            "privacy": {
+              "encryption_level": "AES-256",
+              "zero_knowledge_sync": true,
+              "blockchain_hash_verification": true
+            }
+          }
+        },
+        "historical_records": {
+          "dental_vault": {
+            "active_version": "v2.1",
+            "history": [
+              {
+                "version": "v1.0",
+                "date": "2024-03-24",
+                "clinic": "Dentex",
+                "doctor": "Dr. R. Singh",
+                "finding": "Wisdom tooth (Lower Left 38) Mesioangular impaction; Grade 2",
+                "treatments": "None"
+              },
+              {
+                "version": "v2.1",
+                "date": "2025-01-08",
+                "clinic": "SmilePro",
+                "doctor": "Dr. R. Singh",
+                "finding": "Crown placement required on molar 26",
+                "status": "Completed"
+              }
+            ]
+          },
+          "cardiovascular_matrix": {
+            "active_version": "v3.0",
+            "history": [
+              {
+                "version": "v1.0",
+                "date": "2026-01-10",
+                "avg_hr": 78,
+                "max_hr": 182,
+                "hrv": 57,
+                "ecg_lead_ii": "Normal Sinus Rhythm",
+                "status": "Recovery_Confirmed",
+                "notes": "Post-travel fatigue"
+              },
+              {
+                "version": "v2.0",
+                "date": "2026-02-05",
+                "avg_hr": 80,
+                "max_hr": 182,
+                "hrv": 67,
+                "ecg_lead_ii": "Normal Sinus Rhythm with occasional ectopic beats",
+                "status": "Baseline",
+                "notes": "Baseline reading"
+              },
+              {
+                "version": "v3.0",
+                "date": "2026-02-28",
+                "avg_hr": 74,
+                "max_hr": 167,
+                "hrv": 70,
+                "ecg_lead_ii": "Sinus Tachycardia noted during peak interval",
+                "status": "Optimal",
+                "notes": "Post-travel fatigue"
+              }
+            ]
+          },
+          "fitness_milestones_deep": [
+            {
+              "activity": "5K Run",
+              "performance": {
+                "time": "30:52",
+                "pace": "6:32",
+                "cadence": 165
+              },
+              "physiological": {
+                "avg_hr": 150,
+                "cal_burned": 382
+              },
+              "date": "2026-02-12"
+            },
+            {
+              "activity": "Bench Press",
+              "performance": {
+                "max_rep": "70kg",
+                "sets": 3,
+                "volume_total": "1775kg"
+              },
+              "form_ai_score": 0.84,
+              "date": "2026-03-01"
+            },
+            {
+              "activity": "Deadlift",
+              "performance": {
+                "max_rep": "110kg",
+                "one_rep_max_est": "90kg"
+              },
+              "biomechanics": {
+                "hip_hinge_score": 0.77,
+                "spine_alignment": "Neutral"
+              },
+              "date": "2026-01-29"
+            }
+          ],
+          "medical_interventions": {
+            "surgeries": [
+              {
+                "type": "Appendectomy",
+                "year": 2018,
+                "hospital": "Apollo"
+              }
+            ],
+            "vaccinations": [
+              {
+                "type": "Covid-19",
+                "doses": 3,
+                "last_date": "2022-08-05"
+              },
+              {
+                "type": "Hepatitis B",
+                "status": "Completed"
+              },
+              {
+                "type": "Influenza",
+                "frequency": "Annual",
+                "last_dose": "2025-11-14"
+              }
+            ],
+            "scheduled_appointments": [
+              {
+                "date": "2026-04-25",
+                "specialty": "Dentist",
+                "doctor": "Dr. K. Verma",
+                "reason": "Follow-up",
+                "location": "Columbia Asia",
+                "status": "Confirmed"
+              },
+              {
+                "date": "2026-04-13",
+                "specialty": "Cardiology",
+                "doctor": "Dr. S. Ray",
+                "reason": "Lab Results Review",
+                "location": "Aster CMI",
+                "status": "Scheduled"
+              }
+            ]
+          }
+        }
+      }
+    },
+    {
+      "long_term_memory_supabase": {
+        "user_id": "NL-10001",
+        "metadata": {
+          "name": "Meera Sharma",
+          "age": 40,
+          "gender": "female",
+          "dob": "1986-01-18",
+          "location": "Satellite, Ahmedabad",
+          "geo_coordinates": "23.0225\u00b0 N, 72.5714\u00b0 E",
+          "blood_group": "A+ve",
+          "emergency_contact": {
+            "name": "Anita Sharma",
+            "relation": "Sibling",
+            "phone": "+91-98XXX-XXXXX",
+            "verified": true
+          },
+          "membership_tier": "Premium",
+          "loyalty_points": 24470,
+          "digital_twin_id": "DT-SH-10001-B"
+        },
+        "master_profile": {
+          "primary_goal": "Metabolic Health",
+          "secondary_goals": [
+            "Metabolic Flexibility",
+            "Mental Wellness",
+            "Hormonal Balance",
+            "Core Strength"
+          ],
+          "biological_vitals_baseline": {
+            "structural": {
+              "height_cm": 153.2,
+              "base_weight_kg": 69.0,
+              "body_fat_pct": 23.9,
+              "visceral_fat_rating": 6,
+              "skeletal_muscle_mass_kg": 33.0,
+              "bone_density_zscore": 1.7,
+              "bmi": 29.4
+            },
+            "metabolic": {
+              "basal_metabolic_rate_kcal": 1728,
+              "fasting_glucose_mgdl": 85,
+              "hba1c_pct": 5.2,
+              "insulin_sensitivity_index": 0.7,
+              "lipid_panel": {
+                "hdl": 71,
+                "ldl": 93,
+                "triglycerides": 127,
+                "total_cholesterol": 178
+              }
+            },
+            "respiratory_cardiac": {
+              "vo2_max": 30.1,
+              "resting_heart_rate_bpm": 51,
+              "lung_capacity_liters": 4.5,
+              "resting_bp": "121/79 mmHg",
+              "spo2_baseline_pct": 97,
+              "respiratory_rate_resting": 17
+            },
+            "biomarkers": {
+              "vitamin_d3_level": 62,
+              "b12_level": 245,
+              "hemoglobin_gdl": 12.5,
+              "iron_ferritin_ngml": 129,
+              "cortisol_morning_mcgdl": 21.8,
+              "testosterone_total_ngdl": 19,
+              "crp_level_mg_l": 1.8
+            },
+            "physical_performance": {
+              "grip_strength_kg": 63,
+              "vertical_jump_cm": 43,
+              "max_pushups_1min": 21
+            }
+          },
+          "allergies": [
+            {
+              "substance": "Gluten",
+              "severity": "Mild",
+              "symptoms": [
+                "Bloating",
+                "Fatigue"
+              ]
+            },
+            {
+              "substance": "Penicillin",
+              "severity": "High",
+              "alternative": "Clarithromycin"
+            }
+          ],
+          "preferences": {
+            "diet": {
+              "type": "Paleo",
+              "macronutrient_ratio": "30:40:30",
+              "intermittent_fasting": "5:2",
+              "prohibited_items": [
+                "Red Meat",
+                "Processed Sugar"
+              ]
+            },
+            "workout": {
+              "time": "12:00 PM",
+              "environment": "Gym",
+              "rest_day": "Wednesday",
+              "recovery_tools": [
+                "Cold Plunge",
+                "Compression Boots",
+                "Sauna",
+                "Ice Bath"
+              ]
+            },
+            "ai_interaction": {
+              "tone": "Friendly/Motivational",
+              "verbosity": "Medium",
+              "proactive_alerts": true
+            },
+            "privacy": {
+              "encryption_level": "AES-256",
+              "zero_knowledge_sync": true,
+              "blockchain_hash_verification": false
+            }
+          }
+        },
+        "historical_records": {
+          "dental_vault": {
+            "active_version": "v2.1",
+            "history": [
+              {
+                "version": "v1.0",
+                "date": "2024-03-06",
+                "clinic": "Apex Dental",
+                "doctor": "Dr. K. Verma",
+                "finding": "Initial Cavity Check; Clear",
+                "treatments": "None"
+              },
+              {
+                "version": "v2.1",
+                "date": "2025-06-02",
+                "clinic": "Dentex",
+                "doctor": "Dr. M. Iyer",
+                "finding": "Hairline fracture on incisor 11; Monitoring required",
+                "status": "Completed"
+              }
+            ]
+          },
+          "cardiovascular_matrix": {
+            "active_version": "v3.0",
+            "history": [
+              {
+                "version": "v1.0",
+                "date": "2026-01-10",
+                "avg_hr": 80,
+                "max_hr": 188,
+                "hrv": 46,
+                "ecg_lead_ii": "Mild Bradycardia",
+                "status": "Recovery_Confirmed",
+                "notes": "Optimal week"
+              },
+              {
+                "version": "v2.0",
+                "date": "2026-02-05",
+                "avg_hr": 72,
+                "max_hr": 169,
+                "hrv": 66,
+                "ecg_lead_ii": "Normal Sinus Rhythm",
+                "status": "Elevated",
+                "notes": "Baseline reading"
+              },
+              {
+                "version": "v3.0",
+                "date": "2026-02-28",
+                "avg_hr": 63,
+                "max_hr": 153,
+                "hrv": 60,
+                "ecg_lead_ii": "Normal Sinus Rhythm with occasional ectopic beats",
+                "status": "Baseline",
+                "notes": "High-stress period"
+              }
+            ]
+          },
+          "fitness_milestones_deep": [
+            {
+              "activity": "5K Run",
+              "performance": {
+                "time": "25:29",
+                "pace": "5:09",
+                "cadence": 163
+              },
+              "physiological": {
+                "avg_hr": 157,
+                "cal_burned": 465
+              },
+              "date": "2026-02-18"
+            },
+            {
+              "activity": "Bench Press",
+              "performance": {
+                "max_rep": "70kg",
+                "sets": 3,
+                "volume_total": "2917kg"
+              },
+              "form_ai_score": 0.87,
+              "date": "2026-03-01"
+            },
+            {
+              "activity": "Deadlift",
+              "performance": {
+                "max_rep": "80kg",
+                "one_rep_max_est": "120kg"
+              },
+              "biomechanics": {
+                "hip_hinge_score": 0.75,
+                "spine_alignment": "Neutral"
+              },
+              "date": "2026-02-08"
+            }
+          ],
+          "medical_interventions": {
+            "surgeries": [],
+            "vaccinations": [
+              {
+                "type": "Covid-19",
+                "doses": 3,
+                "last_date": "2023-09-17"
+              },
+              {
+                "type": "Hepatitis B",
+                "status": "Completed"
+              },
+              {
+                "type": "Influenza",
+                "frequency": "Annual",
+                "last_dose": "2025-09-13"
+              }
+            ],
+            "scheduled_appointments": [
+              {
+                "date": "2026-05-10",
+                "specialty": "Cardiology",
+                "doctor": "Dr. P. Nair",
+                "reason": "Annual Physical",
+                "location": "Narayana Health",
+                "status": "Pending_Confirmation"
+              }
+            ]
+          }
+        }
+      }
+    }
+  ]
+}
